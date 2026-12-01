@@ -1,7 +1,7 @@
 import PEqualNP.Defs
 import Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic
 
-namespace PEqualNP.Outside.L_pcx_090_Cert
+namespace PEqualNP.Outside.L_pcx_090.Cert
 
 abbrev V := Fin 4 → ZMod 2
 
@@ -68,7 +68,7 @@ theorem bound (A : AffineSubspace (ZMod 2) V) (b : Bool)
     _ = s.length := List.length_map _
     _ ≤ 4 := small
 
-end PEqualNP.Outside.L_pcx_090_Cert
+end PEqualNP.Outside.L_pcx_090.Cert
 
 theorem PEqualNP.Outside.L_pcx_090 :
     ∀ (A : AffineSubspace (ZMod 2) (Fin 4 → ZMod 2)) (c : ZMod 2), (∀ y ∈ A, y 0 * y 1 + y 2 * y 3 = c) → Set.ncard (A : Set (Fin 4 → ZMod 2)) ≤ 4 := by
@@ -77,7 +77,7 @@ theorem PEqualNP.Outside.L_pcx_090 :
   have h := zero_or_one c
   rcases h with h | h
   · subst c
-    exact L_pcx_090_Cert.bound A false hc
+    exact L_pcx_090.Cert.bound A false hc
   · subst c
-    exact L_pcx_090_Cert.bound A true hc
+    exact L_pcx_090.Cert.bound A true hc
 
