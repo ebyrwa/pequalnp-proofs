@@ -2143,6 +2143,8 @@ theorem wit_rep : PEqualNP.Represents.Represents (fun (i j : Fin 6) => Nat.testB
 
 end PEqualNP.Outside.V_meta_125074__k12
 
+namespace PEqualNP.Outside.V_meta_125074__k12
+
 private theorem twoCapacityWitnessAndLower : ((∃ C : PEqualNP.CircuitLowerBounds.Circuit,
   PEqualNP.MetaComplexity.FanInTwo C ∧
   PEqualNP.MetaComplexity.NestedCover.ReadsBack 12 C ∧
@@ -2161,6 +2163,8 @@ private theorem twoCapacityWitnessAndLower : ((∃ C : PEqualNP.CircuitLowerBoun
   have hs : C.size ≤ 11 := by omega
   exact PEqualNP.Outside.V_meta_125074__k12.refute_core C (fun g hg => ⟨(hF g hg).1, (hF g hg).2, by simp [PEqualNP.Outside.V_meta_125074__k12.NT]⟩) hs hrep
 
+end PEqualNP.Outside.V_meta_125074__k12
+
 theorem PEqualNP.Outside.V_meta_125074__k12 : (∃ C : PEqualNP.CircuitLowerBounds.Circuit,
   PEqualNP.MetaComplexity.FanInTwo C ∧
   PEqualNP.MetaComplexity.NestedCover.ReadsBack 12 C ∧
@@ -2173,5 +2177,5 @@ theorem PEqualNP.Outside.V_meta_125074__k12 : (∃ C : PEqualNP.CircuitLowerBoun
   PEqualNP.NotBracket.notCount C ≤ 2 →
   PEqualNP.Represents.Represents (fun (i j : Fin 6) => Nat.testBit 1200486503 (6 * i.val + j.val)) C →
   12 ≤ C.size) := by
-  obtain ⟨⟨C, hfan, hback, hnot, hsize, hrep⟩, lower⟩ := twoCapacityWitnessAndLower
+  obtain ⟨⟨C, hfan, hback, hnot, hsize, hrep⟩, lower⟩ := PEqualNP.Outside.V_meta_125074__k12.twoCapacityWitnessAndLower
   exact ⟨⟨C, hfan, hback, by omega, hsize, hrep⟩, lower⟩
