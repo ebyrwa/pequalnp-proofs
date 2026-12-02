@@ -2094,6 +2094,8 @@ theorem witness_rep : PEqualNP.Represents.Represents
 
 end PEqualNP.Outside.V_meta_125066__k10
 
+namespace PEqualNP.Outside.V_meta_125066__k10
+
 private theorem twoCapacityWitnessAndLower : ((∃ C : PEqualNP.CircuitLowerBounds.Circuit,
   PEqualNP.MetaComplexity.FanInTwo C ∧
   PEqualNP.MetaComplexity.NestedCover.ReadsBack 12 C ∧
@@ -2117,6 +2119,8 @@ private theorem twoCapacityWitnessAndLower : ((∃ C : PEqualNP.CircuitLowerBoun
       (fun g hg => ⟨(hFan g hg).1, (hFan g hg).2, by simp [PEqualNP.Outside.V_meta_125066__k10.NT]⟩)
       (by omega) hRep
 
+end PEqualNP.Outside.V_meta_125066__k10
+
 theorem PEqualNP.Outside.V_meta_125066__k10 : (∃ C : PEqualNP.CircuitLowerBounds.Circuit,
   PEqualNP.MetaComplexity.FanInTwo C ∧
   PEqualNP.MetaComplexity.NestedCover.ReadsBack 12 C ∧
@@ -2129,5 +2133,5 @@ theorem PEqualNP.Outside.V_meta_125066__k10 : (∃ C : PEqualNP.CircuitLowerBoun
   PEqualNP.NotBracket.notCount C ≤ 2 →
   PEqualNP.Represents.Represents (fun (i j : Fin 6) => Nat.testBit 123015106 (6 * i.val + j.val)) C →
   10 ≤ C.size) := by
-  obtain ⟨⟨C, hfan, hback, hnot, hsize, hrep⟩, lower⟩ := twoCapacityWitnessAndLower
+  obtain ⟨⟨C, hfan, hback, hnot, hsize, hrep⟩, lower⟩ := PEqualNP.Outside.V_meta_125066__k10.twoCapacityWitnessAndLower
   exact ⟨⟨C, hfan, hback, by omega, hsize, hrep⟩, lower⟩
