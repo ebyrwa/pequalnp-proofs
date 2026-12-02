@@ -1994,6 +1994,8 @@ theorem no_smaller : ¬ (∃ C : PEqualNP.CircuitLowerBounds.Circuit,
 
 end PEqualNP.Outside.V_meta_125114__k11
 
+namespace PEqualNP.Outside.V_meta_125114__k11
+
 private theorem twoCapacityWitnessAndLower : (∃ C : PEqualNP.CircuitLowerBounds.Circuit,
   PEqualNP.MetaComplexity.FanInTwo C ∧
   PEqualNP.MetaComplexity.NestedCover.ReadsBack 12 C ∧
@@ -2009,6 +2011,8 @@ private theorem twoCapacityWitnessAndLower : (∃ C : PEqualNP.CircuitLowerBound
   ⟨⟨PEqualNP.Outside.V_meta_125114__k11.wit, PEqualNP.Outside.V_meta_125114__k11.wit_basis, PEqualNP.Outside.V_meta_125114__k11.wit_back, PEqualNP.Outside.V_meta_125114__k11.wit_nots, PEqualNP.Outside.V_meta_125114__k11.wit_size, PEqualNP.Outside.V_meta_125114__k11.wit_rep⟩,
     fun C h1 h2 _ h3 => Nat.succ_le_of_lt (Nat.lt_of_not_le fun h => PEqualNP.Outside.V_meta_125114__k11.no_smaller ⟨C, h1, h2, h, h3⟩)⟩
 
+end PEqualNP.Outside.V_meta_125114__k11
+
 theorem PEqualNP.Outside.V_meta_125114__k11 : (∃ C : PEqualNP.CircuitLowerBounds.Circuit,
   PEqualNP.MetaComplexity.FanInTwo C ∧
   PEqualNP.MetaComplexity.NestedCover.ReadsBack 12 C ∧
@@ -2021,5 +2025,5 @@ theorem PEqualNP.Outside.V_meta_125114__k11 : (∃ C : PEqualNP.CircuitLowerBoun
   PEqualNP.NotBracket.notCount C ≤ 2 →
   PEqualNP.Represents.Represents (fun (i j : Fin 6) => Nat.testBit 11797180649 (6 * i.val + j.val)) C →
   11 ≤ C.size) := by
-  obtain ⟨⟨C, hfan, hback, hnot, hsize, hrep⟩, lower⟩ := twoCapacityWitnessAndLower
+  obtain ⟨⟨C, hfan, hback, hnot, hsize, hrep⟩, lower⟩ := PEqualNP.Outside.V_meta_125114__k11.twoCapacityWitnessAndLower
   exact ⟨⟨C, hfan, hback, by omega, hsize, hrep⟩, lower⟩
