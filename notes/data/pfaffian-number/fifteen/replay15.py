@@ -96,6 +96,26 @@ def verify(low,high):
     print('Exact 15-term signatures up to exchange:',sorted(found))
     return found
 
+def verify_six_weights(low,focused):
+    simple=[read_edge(line,1) for line in focused if line.startswith('shape ')]
+    assert len(simple)==177
+    counts=Counter()
+    for edges in simple+[read_edge(line,1) for line in low if line.startswith('shape ')]:
+        if sum(i in S and j in S for i,j in edges)!=6:continue
+        sig,valid=check(edges)
+        if not valid:continue
+        matrix=[[A[a][i]*A[b][j] for a,b in edges] for i,j in product(range(6),repeat=2)]
+        coef=solve(matrix,basis(matrix))
+        weights=tuple(sorted(int(4*q)*(1 if sum(A[i])*sum(A[j])>0 else -1)
+                             for (i,j),q in zip(edges,coef) if i in S and j in S))
+        assert all((4*q).denominator==1 for q in coef)
+        counts[sig,weights]+=1
+    first=(1,1,1,2,2,2);second=(1,1,1,1,2,3)
+    assert counts=={((7,7,6),first):8,((7,9,6),first):5,((7,11,6),first):4,
+                    ((9,9,6),first):1,((9,9,6),second):4}
+    print('Exact six-singleton-pair weight orbits:',dict(sorted(counts.items())))
+    return counts
+
 def main(work):
     work.mkdir(parents=True,exist_ok=True);binary=work/'profiles15'
     subprocess.run([os.environ.get('CXX','c++'),'-std=c++20','-O3',str(HERE/'profiles15.cpp'),'-o',str(binary)],check=True)
@@ -105,6 +125,9 @@ def main(work):
         with path.open('w')as f:subprocess.run([str(binary),str(lo),str(hi)],stdout=f,check=True)
         logs.append(path.read_text().splitlines())
     verify(*logs)
+    with (work/'nine-nine-six.txt').open('w') as f:
+        subprocess.run([str(binary),'9','9','--six-weights'],stdout=f,check=True)
+    verify_six_weights(logs[0],(work/'nine-nine-six.txt').read_text().splitlines())
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--work-dir',type=Path);a=p.parse_args()
     if a.work_dir:main(a.work_dir.resolve())

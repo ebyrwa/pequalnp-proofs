@@ -23,6 +23,22 @@ Ten signatures come from splitting one term of a 14-term formula. All four possi
 
 The two-copy optimum under the additional condition $a\le4$ is exactly 15. There are two simple support orbits at that optimum, using independent permutations of the six matching coordinates and exchange of boards. Their three two-singleton entries all have oriented weight $+3/4$. Orienting a singleton label means choosing its overall sign to make the sum of its six coordinates positive. At $a=7$, the numbers of simple support orbits for $b=7,9,11$ are eight, five, and four.
 
+## Weights when exactly six pairs are singleton
+
+There are 22 support orbits with six two-singleton entries. The table gives the six coefficients after orienting the singleton columns and multiplying each coefficient by four. In positive characteristic, interpret these integers in the field.
+
+| Singleton counts on the two boards | Weights in quarter units | Support orbits |
+|---|---|---:|
+| 7, 7 | 1, 1, 1, 2, 2, 2 | 8 |
+| 7, 9 | 1, 1, 1, 2, 2, 2 | 5 |
+| 7, 11 | 1, 1, 1, 2, 2, 2 | 4 |
+| 9, 9 | 1, 1, 1, 2, 2, 2 | 1 |
+| 9, 9 | 1, 1, 1, 1, 2, 3 | 4 |
+
+Every formula with thirteen or fourteen terms has at least seven two-singleton entries. Combining a repeated pair or eliminating a coefficient along a linear dependence would produce a shorter formula with at most six such entries. Thus the fifteen support columns are independent in every field where the formula exists, and they determine the coefficients uniquely.
+
+The full signature table leaves four possibilities for the singleton counts. The original low-count search already lists every support orbit for the three possibilities beginning with seven. For the remaining pair of counts, nine and nine, the additional search retains every candidate through the exact linear check. Five of the 177 candidate orbits give formulas. Their quarter-integer coefficients solve all 36 matching equations in every permitted field. The rank checks below exclude additional supports in other permitted characteristics.
+
 ## Verification
 
 Use Python 3.10 or later and a C++20 compiler on Linux or WSL. Run the following command in this directory. Set <code>CXX</code> to select a different compiler.

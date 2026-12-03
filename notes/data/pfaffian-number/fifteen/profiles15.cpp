@@ -11,7 +11,7 @@ using Edges=array<pair<int,int>,15>;
 array<bool,65536> complete, prefix4;
 vector<Vec> marg;
 long long examined=0, solved=0;
-set<Edges> shapes;set<Edges> seenChecks;bool exhaustive=false;
+set<Edges> shapes;set<Edges> seenChecks;bool exhaustive=false,allNineNineSix=false;
 Vec canonical_margin(const Vec& x) {
     Vec best=x;
     for(auto& p:actions){Vec y; for(int i=0;i<16;i++)y[p[i]]=x[i];best=min(best,y);}
@@ -49,6 +49,7 @@ long long cutPass=0;set<array<int,3>> signatures;
 void enumerate(const Vec& x,const Vec& y,Vec rowS,Vec colS){
     Vec rowB=x,colB=y;for(int i=0;i<16;i++){rowB[i]-=rowS[i];colB[i]-=colS[i];}
     array<int,3> profile={mass(x,singles),mass(y,singles),mass(rowS,singles)};
+    if(allNineNineSix&&profile!=array<int,3>{9,9,6})return;
 
     if(!exhaustive&&signatures.count(profile))return;
     vector<Mask> r4,c4;
@@ -139,7 +140,9 @@ int main(int argc,char**argv){
             signatures.insert({min(x,y),max(x,y),old[2]+a*b});}
     }
     cout<<"uncolored "<<feasible<<" normalized "<<cols14.size()<<endl;
-    int mines=stoi(argv[1]),maximum=stoi(argv[2]);exhaustive=maximum<=7;
+    int mines=stoi(argv[1]),maximum=stoi(argv[2]);
+    allNineNineSix=argc==4&&string(argv[3])=="--six-weights";
+    exhaustive=maximum<=7||allNineNineSix;
     int tested=0,active=0;
     for(size_t i=0;i<cols14.size();i++){
         auto &x=cols14[i];int sx=mass(x,singles);
