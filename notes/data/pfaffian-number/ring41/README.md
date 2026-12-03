@@ -1,0 +1,41 @@
+# Three copies of the signed determinant problem over coefficient rings
+
+Let \(R\) be a commutative ring with identity, and let \(u=(1,1,1,1,1,1)\) index the six perfect matchings of \(K_{3,3}\). If two is a unit in \(R\) and \(3r\ne0\), an expression for \(r u^{\otimes3}\) requires **at least 41 signed determinants**. The integer identity with 45 terms and denominator eight gives an upper bound of 45 under the same assumptions. Each board has nine independent edge variables. A term chooses one edge signing on each board and has a coefficient in \(R\). [45-term formula and Lean verification](https://github.com/ebyrwa/pequalnp-proofs/blob/a56b7fefeaa92dd09119ca7adf7028405b1ef222/notes/data/pfaffian-number/Upper45.lean)
+
+In particular, let \(R\) admit an unscaled formula. Equivalently \(4x=2\) has a solution. If \(6\ne0\) in \(R\), the three-copy minimum belongs to **[41,45]**. This includes the integers modulo 9 and modulo 18, even though their residue fields have characteristic two or three. To transfer the bound, use the idempotent \(e=2x\). Two is invertible in \(eR\), two vanishes in \((1-e)R\), and \(3e\ne0\). Restrict to \(eR\) for the lower bound. Extend a 45-term identity over the other component by assigning coefficient one to one term and zero to the others. [Existence criterion and the previous lower bound of 40](https://github.com/ebyrwa/pequalnp-proofs/blob/460ea22f615476ca09481d4f13ca6124b7cb8c0f/notes/data/pfaffian-number/CoefficientRings.md)
+
+## Reproduce the finite proof
+
+Use Python 3.10 or later and a C++20 compiler on Linux or WSL, with assertions enabled. Run the following command from this directory. The program rebuilds both the field search and the ring search from source. The included field directory contains its original explanation, including the signed slice reconstruction.
+
+~~~sh
+python3 replay9.py --work-dir ./checked
+~~~
+
+The final assertion requires all 208 surviving cases to have complete, infeasible signed slice searches. The integer computations for the scaled statement are explained below. This finite search is separate from the Lean verification of the upper bound.
+
+## Local supports with a scaled target
+
+Normalize each signed matching column \(A_i\) to have first coordinate one. Six of the sixteen columns are singleton columns, with sum \(+4\) or \(-4\). The other ten have sum zero. A cut is the set of columns on which a chosen integer covector is nonzero over the integers. Of the 127 cut supports in the replay, 96 have a witness taking value \(2\) or \(-2\) on \(u\). The others have a witness taking value \(6\) or \(-6\). Contraction can only decrease the number of nonzero terms on the selected support.
+
+For any nonzero scalar \(s\), a one-copy expression needs four terms, and a two-copy expression needs at least ten. For \(3s\ne0\), the two-copy minimum is 13 and the normalized signed support is unique up to symmetry. Its coefficient numerators after multiplication by four are \(+s,-s,+2s,-2s\). The determinant of a full minor has absolute value \(2^{21}\), which proves uniqueness over \(R\). These facts and the preceding length-39 exclusion are established in the linked ring proof; the two-copy search also replays here.
+
+At size 14 the ring cut tests give 52 candidate simple support orbits. For each support consistent over the rationals, the replay verifies that the gcd of a collection of full minors is a power of two. The adjugate identities then give injectivity on the coefficient module over \(R\). The rational solutions have denominators dividing four, so multiplying them by \(s\) gives the unique ring solutions. Of these 38 supports, 22 force a zero coefficient. The remaining 16 have oriented two-singleton numerators in \(\{s,2s\}\) whose integer multiplicities sum with weights one and two to nine. For each of the 14 rationally inconsistent supports, an integer combination of rows that annihilates all signing columns takes a power of two, or three times a power of two, on the target (up to a Bézout combination). This excludes the scaled target whenever \(3s\ne0\). The replay also independently solves every one of the 52 systems modulo nine, first reducing modulo three and then lifting every solution.
+
+Combining a repeated projected pair on a 14-term slice gives the unique 13-term support. The two entries of that pair can have individual coefficients outside the canonical list. The local moment search leaves those entries free. Fifteen strong size-six cuts have normalized nonzero column values \(+2\) or \(-2\), so their nonzero coefficients remain nonzero over \(R\).
+
+## The case \(9\mid\operatorname{ord}(r)\)
+
+Assume the additive order of \(r\) is finite and divisible by nine. The previous lower bound of 40 allows us to test precisely 40 distinct nonzero terms. On any axis the 96 cuts with target value \(\pm2\) select at least 13 terms. The remaining 31 select at least ten, since \(3r\ne0\), while \(9r\) can vanish. The size-six design and orbit enumeration give 110,172 margins. The 13- and 14-term singleton counts leave 7,136.
+
+For a nonzero one-board target the set of surviving labels meets all 96 cuts with target value \(\pm2\). If three times that target is nonzero, it meets all 127 cuts. Exhausting the \(2^{16}\) subsets gives the following minimal pairs of singleton and balanced counts. For 96 cuts they are \((0,4),(2,3),(3,1),(6,0)\). For 127 cuts replace \((0,4)\) by \((1,4)\). For 15- and 16-term two-board slices the replay uses these weaker bounds whenever the extra factor of three could kill the target. With \(a,b\) the two singleton counts and \(c\) their overlap, it bounds \((c,k-a-b+c,a-c,a,a+b-2c)\). The lower vector is \((0,0,0,4,0)\) at both sizes. The upper vectors are \((11,10,9,12,14)\) at 15 and \((12,11,12,13,16)\) at 16. The global color tests leave 1,213 histograms and 709 margins.
+
+Sum the six coordinates separately on each of the two other axes. If \(z_i\) is the sum of the oriented eightfold coefficients on terms with source label \(i\) and singleton labels on both other axes, this gives \(\sum_i z_i A_i=18r u\). Strong 13- and 14-term slices force integer multiples of \(r\) at many labels. If \(z_i\) is free, annihilate its column by an integer covector before testing the equation. Equality of two forced multiples, or vanishing of an integer residual times \(r\), implies that their integer difference is zero modulo nine. These tests do not reduce arbitrary coefficients or require a homomorphism \(R\to\mathbb Z/9\).
+
+Exactly 208 histogram-and-margin cases remain after these congruences, up to exchanging axes. They all occur among the 371 signed reconstruction exclusions in the included field replay. The reconstruction uses only the strong 13-term slices, the raw term multiplicities, and comparisons of their forced signed numerators. The four possible lifts \(r,-r,2r,-2r\) are pairwise distinct because two is invertible and \(3r\ne0\). A shared term therefore has one integer numerator in \(\{-2,-1,1,2\}\) on every slice covering it, after correcting the cut signs. The integer trace and exact-cover contradictions apply to each of the 208 cases over \(R\). This excludes length 40.
+
+## Other additive orders
+
+If \(r\) has infinite order, every nonzero integer multiple remains nonzero. Otherwise its order is odd, since two is a unit. If nine does not divide this order and \(3r\ne0\), it has a prime divisor \(p\ge5\). In both situations \(3^j r\ne0\) for every \(j\). All cuts can therefore use the original 13-term demands and the original one-copy color bounds, including successively contracted slices. The preceding full-minor and separator checks supply the same 13- and 14-term profiles over \(R\).
+
+The field replay uses arithmetic in the characteristic only for necessary divisibility tests on integer multiples of \(r\). For infinite order impose integer equality. For finite order use the divisor \(p\), so \(br=0\) implies \(p\mid b\). The two elementary counting exclusions and the 371 signed reconstructions then give the same contradiction. See the [included field proof](field/README.md) for the design enumeration, moment equations, and reconstruction algorithm.
