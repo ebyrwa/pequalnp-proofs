@@ -1,0 +1,3 @@
+'CutDesign.actual_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutDesign.four_board_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutDesign.six_board_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
