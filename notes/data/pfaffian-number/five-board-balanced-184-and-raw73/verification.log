@@ -1,0 +1,7 @@
+Raw 73: six margins have an eligible label; all eligible labels are unique. All required ranks checked on all 16 signings.
+Balanced 183-term marginal orbits: 2304 preliminary survivors: 66
+Eleven profiles with a center-type realization. One is the nine-grid with a 21-term heavy label.
+All ten other profiles force a split. Nine cover every label by triple-simple 70/71 or even-based 72/73 cuts.
+Final degrees: [18, 18, 18, 18, 18, 18, 18, 18, 19, 20] five length-72 cuts, four length-73 cuts, only the 20-label is uncovered.
+Checked all 512 binary incidence vectors at the required common tail; none satisfies the nine cuts.
+No all-balanced five-board 183-term formula exists over F3. The balanced minimum is exactly 184.
