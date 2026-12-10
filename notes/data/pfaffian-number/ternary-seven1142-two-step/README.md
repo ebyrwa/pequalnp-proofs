@@ -1,0 +1,25 @@
+# At least 1,142 terms on seven boards modulo three
+
+The product of the permanents on seven independently weighted K₃,₃ boards needs at least **1,142** signed-determinant products over F₃. The previous lower count was 1,140 and the verified upper count is 1,288. The same lower bound holds for any target scalar of additive order three over any commutative coefficient ring. [Previous six- and seven-board lower counts](https://github.com/ebyrwa/pequalnp-proofs/blob/867928a73d60277fd1fbbf59efa3e44c414480ef/notes/data/pfaffian-number/board-coefficient-growth/README.md) · [Seven-board construction](https://github.com/ebyrwa/pequalnp-proofs/blob/1298c701799a96f64e8077cd98a22e85651071e0/notes/data/pfaffian-number/five-board-184-star-substitution/README.md) · [Universal five-board lower count of 182](https://github.com/open-goat/pequalnp-proofs/discussions/156264)
+
+Here is a reusable two-step inequality. If a target of additive order three on m boards needs at least Q=16u+6 terms, then the same target on m+2 boards needs at least **100u+42**. We require u≥0 and the starting bound to hold for the scalar and its negative. The latter condition is automatic for a minimum length. If two is not invertible in the original ring, first map the formula to R[1/2], which preserves the target's order and can only remove terms. For the universal application the starting bound holds over the localized ring as well. In a field of characteristic three every nonzero target scalar gives the same count.
+
+## Ordinary design cuts
+
+There are ten balanced signing labels and six singleton signing labels. The fifteen ordinary cuts use the matching-coordinate covectors with two negative and four positive entries. Each contains four balanced and two singleton labels and takes value two on the one-board target. Its nonzero evaluations on signings are ±4. Thus it preserves additive order three in every contraction. Each balanced label lies in six cuts, every singleton in five. If an expression has K raw terms and an axis has s singleton occurrences, the total of its fifteen cut sizes is 6K−s. For a particular balanced label of multiplicity x, the six cut sizes through it sum to 4x+2K. This follows from the fact that the balanced label shares two ordinary cuts with each other label.
+
+The known one-step count for an ordinary demand 4a+j is 10a+(0,4,6,9)ⱼ for j=0,1,2,3. It follows from the published integer design table or directly from these two incidence identities. In particular, writing v=4u+1 so Q=4v+2, the one-step lower bound is q=10v+6=40u+16.
+
+On the next board the incidence sum gives K≥5q/2=100u+40. Suppose K equals 100u+40 or 100u+41. Every balanced label has multiplicity at least ⌈(6q−2K)/4⌉=10u+4. Write d=10u+4. Ten such labels use 10d=100u+40 positions. Hence on each axis either every balanced degree is d, one balanced degree is d+1, or there is a single singleton term in addition to ten balanced degrees d. The last case is impossible for an expansion with nonzero coefficients in a ring with two invertible. Contract the marked board with the coordinate sum. Its value on the scaled target is zero, whereas the unique singleton would survive with a unit multiplier and a nonzero tensor. If zero terms occurred after localization they are first removed.
+
+All boards are consequently balanced. Call the possible label of degree d+1 on the first board heavy. With no heavy label mark an arbitrary label instead. Restrict along an ordinary cut on that board. The resulting raw length is q or q+1, and length q+1 is possible only on cuts through the heavy label. Each ordinary cut on another board must retain at least Q terms. If x is the degree of any particular balanced label there, the lower identity gives x≥v at either length. The total excess of the fifteen cuts above Q is 6K′−15Q for a child of length K′. In particular 4x+2K′≤6Q+(6K′−15Q). Substitution gives x≤v+1 at length q and x≤v+2 at q+1. These bounds use raw projected counts, so cancellation cannot weaken them.
+
+## A column that cannot occur
+
+Choose a label of degree d on the second board. For each of the ten first-board labels i let yᵢ be its joint count with this label. Thus Σyᵢ=d. Every four-label ordinary block c on the first board satisfies
+$$v\le\sum_{i\in c}y_i\le v+1+\mathbf1_{\{\mathrm{heavy}\in c\}}.$$
+By summing the six inequalities through a first-board label, 4yᵢ+2d≥6v, so yᵢ≥u. Subtract u from every yᵢ. There are exactly four nonnegative integer units left. Every block must contain at least one and at most two units, with a third allowed only through the marked label.
+
+The verifier constructs the fifteen blocks directly from the balanced signings and checks all binom(13,4)=715 placements of these four units. None works, for any of the ten choices of marked label. This excludes both candidate lengths. No classification of seven-board formulas is assumed.
+
+Taking Q=182 gives the new seven-board count. Iterating the one-step and two-step bounds gives at least 7,142 terms on nine boards and 44,642 on eleven. Run `python verify.py` to check the four-unit obstruction and reproduce the successive counts.
