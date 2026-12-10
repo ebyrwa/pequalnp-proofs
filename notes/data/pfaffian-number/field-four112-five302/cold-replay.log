@@ -1,0 +1,55 @@
+python3 -B proof112/replay.py --work cold112
+In file included from ./proof112/src/pf41_generate.cpp:2:
+./proof112/src/../pf/real_lower.cpp: In function â€˜int original_proof()â€™:
+./proof112/src/../pf/real_lower.cpp:147:60: warning: no return statement in function returning non-void [-Wreturn-type]
+  147 | int main(){geometry();two_copy();margins37();final_check();}
+      |                                                            ^
+In file included from ./proof112/src/pf_fastscalar.cpp:2:
+./proof112/src/../pf/real_lower.cpp: In function â€˜int prev_replay()â€™:
+./proof112/src/../pf/real_lower.cpp:147:60: warning: no return statement in function returning non-void [-Wreturn-type]
+  147 | int main(){geometry();two_copy();margins37();final_check();}
+      |                                                            ^
+In file included from ./proof112/src/pf41_scalar15.cpp:2:
+./proof112/src/../pf/real_lower.cpp: In function â€˜int prev_replay()â€™:
+./proof112/src/../pf/real_lower.cpp:147:60: warning: no return statement in function returning non-void [-Wreturn-type]
+  147 | int main(){geometry();two_copy();margins37();final_check();}
+      |                                                            ^
+In file included from ./proof112/src/pf41_split15.cpp:2:
+./proof112/src/../pf/real_lower.cpp: In function â€˜int original_replay()â€™:
+./proof112/src/../pf/real_lower.cpp:147:60: warning: no return statement in function returning non-void [-Wreturn-type]
+  147 | int main(){geometry();two_copy();margins37();final_check();}
+      |                                                            ^
+Running pf41_generate 41 13
+total 41, tested 53871578, canonical 291130, stabilizer-ordered inputs 1845311
+Running pf_fastscalar
+Running pf41_scalar15
+Running pf41_split15 16
+per-axis color nodes 12894036010
+Running pf41_globals 41 0 ./cold112/meta.txt ./cold112/split.txt
+canonical candidate colored histograms 1251908; total rooted histograms 622430961
+surviving histograms 5927 rooted cases 126604949 distinct margins 12059
+41 terms: 5927 possible color histograms, minimum total singleton count 55.
+Verified all 160 complementary triangle pairs. Six cuts require 330 singleton incidences and allow at most 324.
+Four-board lower bound: 112.
+
+python3 -B proof112/extension.py --first-output cold112 --work final-extension
+In file included from ./proof112/src/geometry.cpp:2:
+./proof112/src/../pf/real_lower.cpp: In function â€˜int preceding_replay()â€™:
+./proof112/src/../pf/real_lower.cpp:147:60: warning: no return statement in function returning non-void [-Wreturn-type]
+  147 | int main(){geometry();two_copy();margins37();final_check();}
+      |                                                            ^
+In file included from ./proof112/src/margins5.cpp:2:
+./proof112/src/../pf/real_lower.cpp: In function â€˜int original_proof()â€™:
+./proof112/src/../pf/real_lower.cpp:147:60: warning: no return statement in function returning non-void [-Wreturn-type]
+  147 | int main(){geometry();two_copy();margins37();final_check();}
+      |                                                            ^
+41 terms: 5927 possible color histograms, minimum total singleton count 55.
+tests 2508 rejections 111 surviving histograms 28 rooted 1356
+tests 1351 rejections 53 surviving histograms 17 rooted 1253
+total 112, tested 9451, canonical 87, stabilizer-ordered inputs 748
+total 13, tested 2100, canonical 29, stabilizer-ordered inputs 206
+All 11 exact moment requests failed over every field of characteristic outside 2 and 3.
+Each board of a length-41 three-board formula has at least 22 singleton labels.
+Length 112 forces seven copies of each label on each of the four boards.
+Length 301: all 435 unordered pairs of five-board marginal classes fail.
+Five-board lower bound: 302.
