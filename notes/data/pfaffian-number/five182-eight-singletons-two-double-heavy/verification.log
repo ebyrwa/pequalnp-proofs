@@ -1,0 +1,6 @@
+Each of the two possible ordinary V pairs leaves exactly one of 8,635 oriented pure length-74 margins. Both heavy V labels have degree eight.
+Input 342 surviving 2 singleton totals [(np.int64(5), 2)]
+At length 74 the five concentrated singleton terms allow only balanced degrees 6,7,7,7,7,7,7,7,7,7.
+Of 342 eligible length-182 margins, two pass the signed filter and one passes the heavy-row constraint.
+The six length-72 cuts each give degree nine on each of three fixed boards. Their singleton pairs are [(4, 15), (2, 15), (4, 8), (2, 8), (1, 4), (1, 2)]
+A minimum-singleton mixed representative has between 8 and 14 singleton terms and at least two complementary boards of type V.
