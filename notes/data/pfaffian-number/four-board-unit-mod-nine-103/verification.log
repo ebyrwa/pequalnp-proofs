@@ -1,0 +1,9 @@
+Every length-14 two-board unit formula contains a double singleton.
+Source / opposite / shared: 12 12 0 required / available: 51 48
+Source / opposite / shared: 12 12 1 required / available: 49 48
+Source / opposite / shared: 13 13 0 required / available: 53 52
+Source / opposite / shared: 13 13 0 required / available: 55 52
+Source / opposite / shared: 13 13 0 required / available: 56 52
+Source / opposite / shared: 14 13 0 required / available: 40 39
+39-term triples with a singleton sum at most 41 are excluded.
+PASS: three boards at 39 terms require 42 singleton occurrences; four boards require at least 103 terms modulo nine.
