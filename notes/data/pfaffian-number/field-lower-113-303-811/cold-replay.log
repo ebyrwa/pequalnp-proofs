@@ -1,0 +1,78 @@
+Running c++ -O3 -std=c++20 ./proof113/previous/src/geometry.cpp -o ./cold113/geometry
+In file included from ./proof113/previous/src/geometry.cpp:2:
+./proof113/previous/src/../pf/real_lower.cpp: In function ‘int preceding_replay()’:
+./proof113/previous/src/../pf/real_lower.cpp:147:60: warning: no return statement in function returning non-void [-Wreturn-type]
+  147 | int main(){geometry();two_copy();margins37();final_check();}
+      |                                                            ^
+Running c++ -O3 -std=c++20 ./proof113/src/margins.cpp -o ./cold113/margins
+In file included from ./proof113/src/margins.cpp:2:
+./proof113/src/../pf/real_lower.cpp: In function ‘int original_proof()’:
+./proof113/src/../pf/real_lower.cpp:147:60: warning: no return statement in function returning non-void [-Wreturn-type]
+  147 | int main(){geometry();two_copy();margins37();final_check();}
+      |                                                            ^
+Running c++ -O3 -std=c++20 ./proof113/src/signature.cpp -o ./cold113/signature
+Running c++ -O3 -std=c++20 ./proof113/profile_search.cpp -o ./cold113/profile
+Running c++ -O3 -std=c++20 ./proof113/exactcolors.cpp -o ./cold113/exact
+Running /usr/bin/python3 -B ./proof113/thin/check.py
+Verified all rational weights and raw profiles from the published support orbits.
+Verified all pivots and every possible exceptional singleton difference.
+Verified 1066 line patterns using integer separating vectors.
+Verified 15 possible labeled profiles. The lower bound is 45.
+Running ./cold113/geometry
+Running ./cold113/signature 16
+Running ./cold113/margins 42 13
+total 42, tested 305074100, canonical 1555056, stabilizer-ordered inputs 8453908
+Running ./cold113/profile ./cold113/geometry.txt ./cold113/hist.txt ./cold113/margins.txt
+processed 50000
+processed 100000
+processed 150000
+processed 200000
+processed 250000
+processed 300000
+processed 350000
+processed 400000
+processed 450000
+processed 500000
+processed 550000
+processed 600000
+processed 650000
+processed 700000
+processed 750000
+processed 800000
+processed 850000
+processed 900000
+processed 950000
+processed 1000000
+processed 1050000
+processed 1100000
+processed 1150000
+processed 1200000
+processed 1250000
+processed 1300000
+processed 1350000
+processed 1400000
+processed 1450000
+processed 1500000
+processed 1550000
+Running ./cold113/exact ./cold113/geometry.txt ./cold113/requests.txt ./cold113/signature.txt 3000000
+583 histograms. Binary tests leave 167. The 256 exact refusals leave two.
+Both have at most 14 singletons per axis; the thin-slice bound is 45.
+Four-board lower bound: 113.
+Five-board lower bound: 303.
+At six-board length 809, none of 11,440 nine-label subsets meets all cut demands.
+Six-board lower bound: 810.
+
+All 53 rational elimination traces remain valid away from [2, 3]
+Verified 286 unsigned line patterns and the interval -118 <= D <= 80, D = 2 mod 3.
+The four-, five-, and six-board bounds also hold in prime characteristics of at least 113.
+
+In file included from ./proof113/previous/src/margins5.cpp:2:
+./proof113/previous/src/../pf/real_lower.cpp: In function ‘int original_proof()’:
+./proof113/previous/src/../pf/real_lower.cpp:147:60: warning: no return statement in function returning non-void [-Wreturn-type]
+  147 | int main(){geometry();two_copy();margins37();final_check();}
+      |                                                            ^
+total 15, tested 2, canonical 2, stabilizer-ordered inputs 2
+total 10, tested 3268760, canonical 15, stabilizer-ordered inputs 275317
+Length 303 on five boards forces one 18 and fifteen 19s on every axis.
+All 120 unordered six-board marginal pairs at length 810 are incompatible.
+Six-board lower bound: 811.

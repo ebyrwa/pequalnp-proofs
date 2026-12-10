@@ -1,0 +1,4 @@
+Verified all rational weights and raw profiles from the published support orbits.
+Verified all pivots and every possible exceptional singleton difference.
+Verified 1066 line patterns using integer separating vectors.
+Verified 15 possible labeled profiles. The lower bound is 45.
