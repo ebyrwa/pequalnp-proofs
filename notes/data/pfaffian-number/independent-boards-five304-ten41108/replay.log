@@ -1,0 +1,11 @@
+At length 114 all 1555840 margins with at most two odd entries fail the block minimum 42.
+An assumed length-303 five-board formula forces such a margin. Five boards require at least 304.
+At 5776 and 5777, the six-unit excess has squared incidence sum 144 but at most 120.
+Two-axis input 5778 rooted margins, classes, eligible pairs, search nodes 505 9 2 5
+Two-axis input 5779 rooted margins, classes, eligible pairs, search nodes 6515 28 101 1454
+Two-axis input 41104 rooted margins, classes, eligible pairs, search nodes 1 1 0 0
+Two-axis input 41105 rooted margins, classes, eligible pairs, search nodes 15 1 0 0
+Two-axis input 41106 rooted margins, classes, eligible pairs, search nodes 505 9 2 5
+Two-axis input 41107 rooted margins, classes, eligible pairs, search nodes 6515 28 101 1454
+Boards 5 through 10: 304, 812, 2166, 5780, 15414, 41108.
+PASS: all incidence and two-axis exclusions.
