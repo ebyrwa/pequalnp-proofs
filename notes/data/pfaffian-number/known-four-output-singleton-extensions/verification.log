@@ -1,0 +1,8 @@
+Checked 130 generic vertex orbits. Two exceptional orbits give 105 labeled vectors.
+Verified all five marked axes of old0.
+Verified all five marked axes of old12.
+Verified all five marked axes of (1, 0, 0, 3).
+Verified all five marked axes of (1, 0, 3, 4).
+Verified all five marked axes of (45, 0, 0, 3).
+Verified all five marked axes of (45, 0, 3, 4).
+Every extension of each of the 30 marked maps has raw cost at least 1,288.
