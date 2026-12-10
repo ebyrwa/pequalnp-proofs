@@ -1,0 +1,8 @@
+(0, 0, 0) tests 1327104 hits 1327104
+(0, 0, 1) tests 0 hits 0
+(0, 1, 0) tests 0 hits 0
+(0, 1, 1) tests 0 hits 0
+(1, 0, 0) tests 0 hits 0
+(1, 0, 1) tests 0 hits 0
+(1, 1, 0) tests 0 hits 0
+(1, 1, 1) tests 4096 hits 4096

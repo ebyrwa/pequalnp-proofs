@@ -1,0 +1,8 @@
+11520 dictionary symmetries fix the target and act transitively on 80 planes.
+Two-board margin 0 fixed-plane solutions 1152 two-sided square cases 288
+Two-board margin 1 fixed-plane solutions 2304 two-sided square cases 0
+12-term example [(2, 0), (3, 1), (4, 1), (5, 0), (8, 2), (9, 4), (10, 8), (11, 15), (12, 14), (13, 9), (14, 5), (15, 3)]
+Pairings: 16065 cover every cut once, 105 share cut profiles, 2 orbit types.
+32-term example, local type 0 cube parity bits (0, 0, 0, 0, 0, 0, 0, 0)
+32-term example, local type 1 cube parity bits (0, 0, 1, 1, 0, 1, 0, 1)
+PASS
