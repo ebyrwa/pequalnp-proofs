@@ -1,0 +1,2 @@
+9 boards: 39366 sample terms and 21720 correction terms.
+61086 distinct signed terms: checked 10077696 matching coefficients at denominator 1024.
