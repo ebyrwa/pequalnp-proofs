@@ -1,0 +1,5 @@
+380 local three-dimensional flats passed the localization test.
+Witness 0: 2,433,360 localized old subsets tested, zero survivors.
+Witness 0: source rank 184, all tail ranks 179, and a 186-term neighbor verified.
+Witness 12: 3,056,028 localized old subsets tested, zero survivors.
+Witness 12: source rank 184, all tail ranks 179, and a 186-term neighbor verified.
