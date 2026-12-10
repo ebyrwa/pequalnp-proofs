@@ -1,0 +1,28 @@
+Running g++
+In file included from /mnt/e/Codex/pnp/dec10/circuit/singleton52/src/margins.cpp:2:
+/mnt/e/Codex/pnp/dec10/circuit/singleton52/src/../pf/real_lower.cpp: In function ‘int original_proof()’:
+/mnt/e/Codex/pnp/dec10/circuit/singleton52/src/../pf/real_lower.cpp:147:60: warning: no return statement in function returning non-void [-Wreturn-type]
+  147 | int main(){geometry();two_copy();margins37();final_check();}
+      |                                                            ^
+Running g++
+In file included from /mnt/e/Codex/pnp/dec10/circuit/singleton52/src/geometry.cpp:2:
+/mnt/e/Codex/pnp/dec10/circuit/singleton52/src/../pf/real_lower.cpp: In function ‘int preceding_replay()’:
+/mnt/e/Codex/pnp/dec10/circuit/singleton52/src/../pf/real_lower.cpp:147:60: warning: no return statement in function returning non-void [-Wreturn-type]
+  147 | int main(){geometry();two_copy();margins37();final_check();}
+      |                                                            ^
+Running g++
+Running g++
+Running g++
+Running g++
+Running geometry
+Running signature
+Running margins
+Running profile
+Reused three completed margin-profile passes, 24,207 distinct histograms.
+Running exactcolors
+24,207 histograms; 4254 exact refusals; one rooted triple remains.
+Running enumerate
+Ten local color assignments: four contradictory weights and six surviving-coordinate differences of six.
+Four boards: at length 113, ten tight cuts require 520 opposite singleton occurrences; their maximum is 516.
+Five boards: at length 304, all sixteen label multiplicities on each axis equal 19 and every design cut has length 114.
+PASS: every 42-term three-board formula has at least 52 singleton occurrences outside characteristics two and three.
