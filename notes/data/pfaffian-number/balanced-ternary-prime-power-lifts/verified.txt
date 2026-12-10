@@ -1,0 +1,5 @@
+2 boards: all 36 integer coefficients agree. 10 unit words and 5 first-digit words.
+3 boards: all 216 integer coefficients agree. 28 unit words and 36 first-digit words.
+One-board minimal (singleton, balanced) counts: [(0, 4), (2, 3), (3, 1), (6, 0)]
+Prices by number of singleton labels: 0, 14628/17375, 1, 1, 1, 1
+Five-board first digit: 272319/2224 so at least 123 extra signing words and at least 307 terms.
