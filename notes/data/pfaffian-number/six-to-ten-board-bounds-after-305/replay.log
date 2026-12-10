@@ -1,0 +1,4 @@
+At length 114 all 1555840 margins with at most two odd entries fail the block minimum 42.
+An assumed length-303 five-board formula forces such a margin. Five boards require at least 304.
+Two-axis input 41276 rooted margins, classes, eligible pairs, search nodes 70 3 1 89
+PASS: from five-board 305, boards six through ten need at least 816, 2176, 5804, 15478, 41277 terms.
