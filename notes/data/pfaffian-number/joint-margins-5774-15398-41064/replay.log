@@ -1,0 +1,10 @@
+Eight boards, labeled margins: 196
+Eight boards: all 360-occurrence fibers excluded. Lower bound 5773.
+Nine-board lower bound 15396.
+Ten boards: the 1+16 margins at 41056 and 41057 all fail. Lower bound 41058.
+PASS
+Length 5773: 1050 rooted labeled margins, 7 classes, 28 pairs rejected in 4408 nodes.
+Length 41062 rooted labeled margins 10 classes 1 incompatible pairs 1 search nodes 1
+Length 41063 rooted labeled margins 150 classes 2 incompatible pairs 3 search nodes 3
+Lower bounds: 5774, 15398, 41064.
+PASS
