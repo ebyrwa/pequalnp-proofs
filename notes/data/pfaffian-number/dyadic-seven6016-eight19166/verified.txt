@@ -1,0 +1,4 @@
+7 boards: 4374 sample terms and 1642 correction terms.
+witness-7-6016-256.txt: 6016 distinct terms, 279936 matching coefficients each equal 256/256.
+8 boards: 13122 sample terms and 6044 correction terms.
+witness-8-19166-512.txt: 19166 distinct terms, 1679616 matching coefficients each equal 512/512.
