@@ -1,0 +1,73 @@
+Running g++ -std=c++20 -O3 min12.cpp -o min12
+Running g++ -std=c++20 -O3 weights41.cpp -o weights41
+Running g++ -std=c++20 -O3 moment.cpp -o moment
+Running g++ -std=c++20 -O3 allparts.cpp -o allparts
+Running g++ -std=c++20 -O3 fastroles.cpp -o fastroles
+Running g++ -std=c++20 -O3 binaryjoin.cpp -o binaryjoin
+Running g++ -std=c++20 -O3 finaljoin.cpp -o finaljoin
+Running g++ -std=c++20 -O3 localbound.cpp -o localbound
+Running g++ -std=c++20 -O3 signedjoin.cpp -o signedjoin
+Running g++ -std=c++20 -O3 trijoin.cpp -o trijoin
+Running g++ -std=c++20 -O3 fullroles.cpp -o fullroles
+In file included from /mnt/e/Codex/pnp/dec10/circuit/real42/checker/fullroles.cpp:5:
+/mnt/e/Codex/pnp/dec10/circuit/real42/checker/moment.cpp: In function ‘int moment_unused_main(int, char**)’:
+/mnt/e/Codex/pnp/dec10/circuit/real42/checker/moment.cpp:143:1: warning: no return statement in function returning non-void [-Wreturn-type]
+  143 | }
+      | ^
+Running g++ -std=c++20 -O3 fullsigned.cpp -o fullsigned
+Running python3 -B binary.py
+Columns [1, 17, 9, 57, 5, 53, 45, 61, 3, 51, 43, 59, 39, 55, 47, 31] planes 80 margins 180 orbits 2
+(0, 0, 0, 2, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 2) Counter({4: 14, 8: 2})
+(0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1) Counter({4: 12, 6: 4})
+Running min12 binary.in
+Running python3 -B prepare.py
+Running weights41 weights41.in
+6580 odd margins
+Running python3 -B export.py
+Running moment 200000
+Running python3 -B live.py
+live h,e Counter({43: 7, 10: 6, 12: 6, 47: 6, 2: 5, 41: 5, 36: 4, 42: 4, 56: 4, 1: 3, 6: 3, 15: 3, 19: 3, 21: 3, 22: 3, 26: 3, 45: 3, 53: 3, 55: 3, 0: 2, 3: 2, 5: 2, 8: 2, 11: 2, 13: 2, 20: 2, 24: 2, 28: 2, 50: 2, 7: 1, 16: 1, 23: 1, 25: 1, 44: 1, 46: 1, 48: 1, 54: 1}) records 2052
+live queries [(0, 30), (1, 267), (2, 69), (3, 190), (5, 15), (6, 78), (7, 22), (8, 261), (10, 430), (11, 64), (12, 67), (13, 41), (15, 64), (16, 10), (19, 55), (20, 128), (21, 200), (22, 617), (23, 10), (24, 40), (25, 20), (26, 89), (28, 49), (36, 111), (41, 55), (42, 777), (43, 1209), (44, 101), (45, 128), (46, 93), (47, 40), (48, 101), (50, 22), (53, 119), (54, 92), (55, 18), (56, 10)] total 5692
+Running allparts 5000000 selector.in all.bin
+Running fastroles all.bin all-rec.in allroles.in
+5692 queries; 147670 raw two-color roles, 6477 canonical
+Running python3 -B requests.py
+unique projection tests [29854, 452305] max [(134, 344948), (127, 247283), (100, 121477)]
+Running binaryjoin allroles.in all-pair0.in 0
+Projection 0: 12144 of 29854 pairs passed.
+Running binaryjoin allroles.in all-pair1.in 1
+Projection 1: 424589 of 452305 pairs passed.
+Running finaljoin
+Running python3 -B prunejoin.py
+joined roots 21275 hist 35 per histogram [(0, 1337), (1, 132), (2, 424), (3, 80), (5, 8), (6, 20), (7, 16), (8, 197), (10, 274), (11, 46), (12, 36), (13, 3604), (15, 97), (16, 20), (19, 1331), (20, 44), (21, 61), (22, 124), (23, 2), (24, 32), (25, 4), (26, 482), (28, 32), (36, 1102), (41, 494), (42, 7102), (43, 1901), (44, 35), (45, 254), (46, 3), (47, 1), (50, 8), (53, 1944), (55, 27), (56, 1)]
+Running python3 -B exportsmooth.py
+Running python3 -B groupmax.py
+Running localbound
+Accepted 7161 of 37300 records
+Running python3 -B sigreq.py
+numerator types 267 signed tests 847669
+Running signedjoin
+Signed pairs passing 305347 of 847669
+Running python3 -B virtual.py
+virtual cases 363
+Running trijoin
+Histogram counts: [(5, 8), (6, 20), (7, 16), (8, 64), (16, 20), (19, 1), (20, 3), (21, 7), (22, 18), (23, 2), (24, 4), (25, 4), (26, 98), (28, 32), (36, 1), (44, 35), (53, 1), (55, 8)]
+Running python3 -B fullprep.py
+selected local queries 885 local records 292
+Running fullroles
+Selected 28222; exact partitions 21178; 26352 raw roles, 8333 canonical roles
+Running python3 -B rolesrequests.py
+B and S pairs 7926 211426 signed region types 147 virtual groups 107
+Running fullsigned
+Signed full pairs 26024 / 211426 incl 26005 unresolved.
+Running python3 -B finish.py
+Final pair exclusions: {'tested': 569, 'no opposite pair': 519, 'empty one-board enumeration': 50}
+Running binaryjoin allroles.in pairs.in 0
+Projection 0: 3 of 3 pairs passed.
+Running binaryjoin allroles.in pairs.in 1
+Projection 1: 3 of 3 pairs passed.
+Running signedjoin
+Signed pairs passing 3 of 3
+Running fullsigned
+Signed full pairs 3 / 3 incl 0 unresolved.
+PASS: all 587,980 length-41 checkpoint triples are excluded. The 45-term witness passes the matching equations and the three full signed tests.

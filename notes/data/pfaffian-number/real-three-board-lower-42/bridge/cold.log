@@ -1,0 +1,54 @@
+Running g++ -O3 -std=c++20 geometry.cpp -o geometry
+In file included from /mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/geometry.cpp:2:
+/mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/../pf/real_lower.cpp: In function ‘int preceding_replay()’:
+/mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/../pf/real_lower.cpp:147:60: warning: no return statement in function returning non-void [-Wreturn-type]
+  147 | int main(){geometry();two_copy();margins37();final_check();}
+      |                                                            ^
+Running g++ -O3 -std=c++20 pf41_degree.cpp -o degree
+Running g++ -O3 -std=c++20 one_axis.cpp -o single
+Running g++ -O3 -std=c++20 -DUSE_JOINT_WEIGHTS pf41_joint.cpp pf41_jointweights.cpp -o joint
+In file included from /mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/pf41_joint.cpp:2:
+/mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/pf41_localcolor.cpp: In function ‘int previous_color_main(int, char**)’:
+/mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/pf41_localcolor.cpp:111:1: warning: control reaches end of non-void function [-Wreturn-type]
+  111 | }
+      | ^
+Running geometry 
+In file included from /mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/pf41_generate.cpp:2:
+/mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/../pf/real_lower.cpp: In function ‘int original_proof()’:
+/mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/../pf/real_lower.cpp:147:60: warning: no return statement in function returning non-void [-Wreturn-type]
+  147 | int main(){geometry();two_copy();margins37();final_check();}
+      |                                                            ^
+In file included from /mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/pf_fastscalar.cpp:2:
+/mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/../pf/real_lower.cpp: In function ‘int prev_replay()’:
+/mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/../pf/real_lower.cpp:147:60: warning: no return statement in function returning non-void [-Wreturn-type]
+  147 | int main(){geometry();two_copy();margins37();final_check();}
+      |                                                            ^
+In file included from /mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/pf41_scalar15.cpp:2:
+/mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/../pf/real_lower.cpp: In function ‘int prev_replay()’:
+/mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/../pf/real_lower.cpp:147:60: warning: no return statement in function returning non-void [-Wreturn-type]
+  147 | int main(){geometry();two_copy();margins37();final_check();}
+      |                                                            ^
+In file included from /mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/pf41_split15.cpp:2:
+/mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/../pf/real_lower.cpp: In function ‘int original_replay()’:
+/mnt/e/Codex/pnp/dec10/circuit/real42/bridge/src/../pf/real_lower.cpp:147:60: warning: no return statement in function returning non-void [-Wreturn-type]
+  147 | int main(){geometry();two_copy();margins37();final_check();}
+      |                                                            ^
+Running pf41_generate 41 13
+total 41, tested 53871578, canonical 291130, stabilizer-ordered inputs 1845311
+Running pf_fastscalar
+Running pf41_scalar15
+Running pf41_split15 16
+per-axis color nodes 12894036010
+Running pf41_globals 41 0 /tmp/pf41-real42-cold/meta.txt /tmp/pf41-real42-cold/split.txt
+canonical candidate colored histograms 1251908; total rooted histograms 622430961
+surviving histograms 5927 rooted cases 126604949 distinct margins 12059
+41 terms: 5927 possible color histograms, minimum total singleton count 55.
+Running degree geometry.txt refined.in global.txt 1
+tests 667031 rejections 18188 surviving histograms 5637 rooted 114954219
+Degree filter 5637 114954219
+Running single single.in 15000000
+Running joint geometry.txt joint.in 1000000 1
+joint unknown 0 excluded 3951 feasible 0
+Confirmed claims 9167 of 9167 scalar; 3951 of 3951 joint
+Remaining 57 histograms; 587980 triples; outside checkpoint: 0
+PASS: all unrestricted 41-term real formulas enter the listed checkpoint.
