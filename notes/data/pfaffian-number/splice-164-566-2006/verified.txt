@@ -1,0 +1,3 @@
+witness-4-164-16.txt: 164 distinct terms, 1296 matching coefficients each equal 16/16.
+witness-5-566-32.txt: 566 distinct terms, 7776 matching coefficients each equal 32/32.
+witness-6-2006-64.txt: 2006 distinct terms, 46656 matching coefficients each equal 64/64.
