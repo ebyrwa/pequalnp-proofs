@@ -1,0 +1,9 @@
+Recovered all 3,086 signed optima meeting the reference at 16 or more positions.
+vertices 3086 matrix ready
+All 2,775 unordered pairs of 28- or 32-opposite neighbors have triple-sum weight at least 112.
+Input 6960 surviving 1144 singleton totals [(np.int64(15), 11), (np.int64(16), 78), (np.int64(17), 21), (np.int64(18), 168), (np.int64(19), 73), (np.int64(20), 214), (np.int64(21), 81), (np.int64(22), 197), (np.int64(23), 55), (np.int64(24), 106), (np.int64(25), 18), (np.int64(26), 61), (np.int64(27), 8), (np.int64(28), 22), (np.int64(29), 2), (np.int64(30), 16), (np.int64(31), 1), (np.int64(32), 5), (np.int64(34), 4), (np.int64(36), 1), (np.int64(38), 1), (np.int64(42), 1)]
+Mixed margins above 14 singleton occurrences after the original overlap test: 1144 {'triple gap': 889, 'graph': 251, 'full tests': 4} largest signed search nodes 47
+The six ordinary row-domain upper bounds for U/V pairs are [5, 5, 5, 4, 5, 5]
+Input 222 surviving 12 singleton totals [(np.int64(0), 12)]
+All 12 balanced profiles checked. Distance four and distance two are excluded. Exactly the two one- or two-heavy profiles remain.
+If a minimum-singleton length-182 representative is mixed, it has 5 to 14 singleton occurrences confined to one board. Each other board has degrees (18 x 9,20) or (18 x 8,19,19).
