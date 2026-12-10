@@ -1,0 +1,8 @@
+Length 73: 11 balanced degree orbits; 24 full-rank star groups, six full-rank even groups, 12 rank-four punctures.
+Every puncture gives 63 distinct ordinary atoms that extend to an explicitly checked seven-term completion.
+Length 182: 956 balanced candidate margins; 19 pass signed overlaps, also when equal-star identifications are allowed; eight pass the triangle test; five pass the 71/72 test.
+Three of the five force even complementary margins, and the one-heavy U profile is covered by the nine-cut 184 bound.
+Only (18 x 8,19,19) remains, with five required even cuts at length 72 and eight cuts at length 73.
+Numbers of compulsory 36-position overlaps for the eight 73-cuts: [2, 2, 2, 2, 2, 2, 2, 2]
+The 72/73 cuts cover every label, completing the duplicate-fiber contradiction.
+Every unrestricted five-board formula in characteristic three needs at least 183 terms. The known upper bound is 184.
