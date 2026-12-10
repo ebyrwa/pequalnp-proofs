@@ -1,0 +1,6 @@
+The five source margins agree with the preceding full replay.
+Modulus 5 : all 61 source-margin and projection cases failed.
+Modulus 7 : all 61 source-margin and projection cases failed.
+Modulus 11 : all 61 source-margin and projection cases failed.
+Quarter-weight differences have absolute value at most nine. Modulus 11 tests exact equality.
+Four, five and six boards need at least 113, 303 and 811 terms over all fields of characteristic outside two and three.
