@@ -1,0 +1,15 @@
+13 labelled 2880 orbits 23
+passed 56 colors 18
+orbits 25
+8 9 5 15120 0
+8 9 7 3420 0
+9 8 5 15120 0
+9 8 7 3420 0
+9 9 6 25920 0
+9 9 8 13032 6
+One orbit among 76,032 labeled-support tests with fixed colored representatives.
+The six accepting supports all have rank 13 modulo three. Every optimum has colors (9,9,8).
+37 labelled 15498 orbits 77
+At length 37 the 15,498 axial margins have 77 orbits.
+Compatible unordered axial pairs: 0 and compatible triples: 0
+PASS: the unit on three boards needs at least 38 terms modulo nine and at every higher power of three.
