@@ -1,0 +1,15 @@
+{
+  "README.md": "6712009fecb69faf38d807f719df9b340f31a1d5b60cc1f06e81778f244d6c5d",
+  "fibers2.cpp": "68a1ce93364831487ee0dc6e822c9a7cb5b34e6d640bd53378373e3f0c94dfb4",
+  "grid-theorem/README.md": "fa1668a4d2a9f559daafd4c16c71eb4470b31cac88cb49628bc87cd408f7ab38",
+  "grid-theorem/axes.cpp": "bc1280cde83fe8944253f8e12d2fff2a58e40e2d0b6189a06b7eb6a03713280c",
+  "grid-theorem/verify.py": "5dd96afe4c3dfa657260a3928d7cf0dac549ce19a70aa2fcfc423f4db5b32edb",
+  "residue-bound/README.md": "4b1dfe756d74580169fa734064b407642cabb28abef3a5739ba0c44f086bd361",
+  "residue-bound/axes.cpp": "bc1280cde83fe8944253f8e12d2fff2a58e40e2d0b6189a06b7eb6a03713280c",
+  "residue-bound/children.py": "22dec4a9285726b1d8707e0d8ced65a72ee5616127b3d2700ace6a443f498a4e",
+  "residue-bound/feasible.cpp": "e1f96415a66836bdbdd080cf36fe4299bdc48867c9f8553ca153b95595433ac5",
+  "residue-bound/fibers.cpp": "4e93d50129768ae7ee3a8ebb6828f47c66b353ebb1d81b2da02a8d4b78b46f6e",
+  "residue-bound/joint.cpp": "c93f3e1cf558e8534ed7e07c6b3a2104ac40212ee175ebd9abe16d4704a216e9",
+  "residue-bound/verify.py": "c26047af923fd37c066aa96d47d18e8041a4dedc4fa1a567db9641d8e7bbe24d",
+  "verify.py": "be86e9fd323fc87ada15f60b1c795bb8c45a482f2afb8ae3b325ebe5ddcb84da"
+}
