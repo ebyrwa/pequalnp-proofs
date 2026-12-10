@@ -1,0 +1,56 @@
+[
+  {
+    "name": "five-board-183-lower",
+    "commit": "f5cd2e4cbe3a8e04b248f9afa2f84d11d646a08d",
+    "raw_base": "https://raw.githubusercontent.com/ebyrwa/pequalnp-proofs/f5cd2e4cbe3a8e04b248f9afa2f84d11d646a08d/notes/data/pfaffian-number/five-board-183-lower",
+    "files": {
+      "Auto.cpp": "d4d38cc3ff736c3daffec00a39b0e9f3e5ffe3d6",
+      "Gen.cpp": "c8330bce4067df61d0359f38de68228740045240",
+      "Margins.cpp": "882f219b5daf83a3a77007c431e31535ffb5ffea",
+      "README.md": "1c0153e7205de48178a71353aedebfab9213efeb",
+      "embeddings.py": "ac233532742bc76caa9d62cdb81e2ea9549267a3",
+      "manifest.json": "6291647e38086bd8c447fe04f1c8b230ee8689bc",
+      "reference72.txt": "b75a3dccdf279117ff35ceefae54cffcfcf79bbc",
+      "references.json": "aed2fd9a5f4eb28795a08919c6b7ff9e9b0d9e50",
+      "signed-overlap.txt": "eeba89247e5f871c1038813b993cbfc8bf90a035",
+      "verification.log": "5d24f08f1bcc3ddca40d3fd2c02ea16c5cef994b",
+      "verify.py": "8c3b0483cb6b6bef0e6017493458dad55dd45e98"
+    },
+    "args": [
+      "--work",
+      "work"
+    ]
+  },
+  {
+    "name": "five-board-183-balanced-reduction",
+    "commit": "1fec68c6632cb0ea47aed4eab7aa13f6dc0c0924",
+    "raw_base": "https://raw.githubusercontent.com/ebyrwa/pequalnp-proofs/1fec68c6632cb0ea47aed4eab7aa13f6dc0c0924/notes/data/pfaffian-number/five-board-183-balanced-reduction",
+    "files": {
+      "README.md": "97dec3e9dd20c230858492c4e1e5874e7d2f3d8b",
+      "verify.py": "301b705edcbb029cb11b265ed5b6e59b3324856b",
+      "Margins.cpp": "882f219b5daf83a3a77007c431e31535ffb5ffea",
+      "screen.cpp": "667e1cea8b0ba5f64768e291f2ef4268fcd3d634",
+      "signed-overlap.txt": "eeba89247e5f871c1038813b993cbfc8bf90a035"
+    },
+    "args": []
+  },
+  {
+    "name": "five-board-balanced-184-and-raw73",
+    "commit": "068c87ac658e2dc48b9651731ff57980bd790881",
+    "raw_base": "https://raw.githubusercontent.com/ebyrwa/pequalnp-proofs/068c87ac658e2dc48b9651731ff57980bd790881/notes/data/pfaffian-number/five-board-balanced-184-and-raw73",
+    "files": {
+      "Margins.cpp": "882f219b5daf83a3a77007c431e31535ffb5ffea",
+      "README.md": "f2452dfc784356d882b815f2b3801a82b38b0c6f",
+      "even-overlap.txt": "714467fcbc107be25094a151b27c2d92d607cdbc",
+      "manifest.json": "037c7953a6bca63feb8cbaf45360910b4e6bc2be",
+      "mixed-overlap.txt": "33aad3ee99cd3a49ded47d73ea244e1e83f8bafd",
+      "signed-overlap.txt": "eeba89247e5f871c1038813b993cbfc8bf90a035",
+      "verification.log": "8263928a025bcbee97bca8e803b3856cc550e376",
+      "verify.py": "667acee4417bc0c960f8fc0f6bc8ca18ca2b4692"
+    },
+    "args": [
+      "--work",
+      "work"
+    ]
+  }
+]
