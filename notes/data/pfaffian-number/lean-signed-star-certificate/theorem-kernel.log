@@ -1,0 +1,5 @@
+'StarLift.signed_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarLift.preserves_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarLift.kills_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarLift.star_destinations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarLift.errors_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
