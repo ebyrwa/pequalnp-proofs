@@ -1,0 +1,2 @@
+All 19 finite exceptions passed by rational arithmetic; smallest margin exceeds 0.229.
+The overlap factor is less than 0.93 and its twentieth power is less than 1/4.
