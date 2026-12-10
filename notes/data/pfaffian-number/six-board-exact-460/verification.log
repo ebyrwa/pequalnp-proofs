@@ -1,0 +1,6 @@
+six460-triangle-1.txt: largest absolute integer coefficient 460, magnitude-460 entries 3.
+six460-triangle-1.txt: 460 distinct sites; 46,656 coefficients equal one modulo 3; all six axes have ten labels of size 46.
+six460-triangle-45.txt: largest absolute integer coefficient 268, magnitude-460 entries 0.
+six460-triangle-45.txt: 460 distinct sites; 46,656 coefficients equal one modulo 3; all six axes have ten labels of size 46.
+The fifteen integral cuts retain each balanced label six times and each singleton label five times.
+The published five-board lower bound of 184 gives 15*184/6 = 460.
