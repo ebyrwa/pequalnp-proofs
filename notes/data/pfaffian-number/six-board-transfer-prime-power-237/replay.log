@@ -1,0 +1,10 @@
+Exact balanced correction counts: {1: 633, 2: 1568, 3: 182, 4: 149}
+Every t>=2 separates from the real minimum for n >= ceil(1533(t-1)/5)-17.
+Modulo 9, strictly shorter than real formulas from n=237.
+Modulo 27, strictly shorter than real formulas from n=528.
+Modulo 81, strictly shorter than real formulas from n=827.
+Modulo 243, strictly shorter than real formulas from n=1126.
+Modulo 729, strictly shorter than real formulas from n=1427.
+Modulo 2187, strictly shorter than real formulas from n=1730.
+Modulo 6561, strictly shorter than real formulas from n=2032.
+Modulo 19683, strictly shorter than real formulas from n=2336.
