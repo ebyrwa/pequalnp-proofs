@@ -1,0 +1,11 @@
+Signed symmetry subgroup 0 72
+Signed symmetry subgroup 1 720
+Neighbors 0 0 420 different cut intersections 420
+Neighbors 0 1 108 different cut intersections 108
+Neighbors 1 0 1080 different cut intersections 1080
+Neighbors 1 1 272 different cut intersections 226
+Ordered feasible triangle pairs 0 0 three-edge stars 0
+Ordered feasible triangle pairs 1 92 three-edge stars 0
+six460-triangle-1.txt: recovered the common 46 sites; rank 410 on 414 exclusive sites; exactly three binary color solutions, each of size 138.
+six460-triangle-45.txt: recovered the common 46 sites; rank 410 on 414 exclusive sites; exactly three binary color solutions, each of size 138.
+All 46 known triangles are accounted for. Each admits a unique completion up to permuting the three colors.
