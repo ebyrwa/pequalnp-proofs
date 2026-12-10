@@ -1,0 +1,19 @@
+six460-triangle-1.txt: largest absolute integer coefficient 460, magnitude-460 entries 3.
+six460-triangle-1.txt: 460 distinct sites; 46,656 coefficients equal one modulo 3; all six axes have ten labels of size 46.
+Witness 1: all six frames have rank 455 and exactly the five lifted balanced-label relations.
+six460-triangle-45.txt: largest absolute integer coefficient 268, magnitude-460 entries 0.
+six460-triangle-45.txt: 460 distinct sites; 46,656 coefficients equal one modulo 3; all six axes have ten labels of size 46.
+Witness 45: all six frames have rank 455 and exactly the five lifted balanced-label relations.
+old12: 36 children; highest absolute integer coefficient 124.
+(1, 0, 0, 3): 72 children; highest absolute integer coefficient 184.
+(1, 0, 3, 4): 24 children; highest absolute integer coefficient 184.
+(45, 0, 0, 3): 36 children; highest absolute integer coefficient 92.
+(45, 0, 3, 4): 12 children; highest absolute integer coefficient 88.
+All 180 children are accounted for. The two published words and the four new representatives have six different histograms.
+Every representative has 184 distinct sites on every three-board projection.
+Five-board representative old12: all five projected spans contain exactly their 184 original four-board signing sites.
+Five-board representative (1, 0, 0, 3): all five projected spans contain exactly their 184 original four-board signing sites.
+Five-board representative (1, 0, 3, 4): all five projected spans contain exactly their 184 original four-board signing sites.
+Five-board representative (45, 0, 0, 3): all five projected spans contain exactly their 184 original four-board signing sites.
+Five-board representative (45, 0, 3, 4): all five projected spans contain exactly their 184 original four-board signing sites.
+Every local signing can be detected separately from any two others. The ordinary cuts killing any balanced signing span its entire annihilator.
