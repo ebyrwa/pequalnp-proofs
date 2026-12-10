@@ -1,0 +1,7 @@
+old12: 36 children; highest absolute integer coefficient 124.
+(1, 0, 0, 3): 72 children; highest absolute integer coefficient 184.
+(1, 0, 3, 4): 24 children; highest absolute integer coefficient 184.
+(45, 0, 0, 3): 36 children; highest absolute integer coefficient 92.
+(45, 0, 3, 4): 12 children; highest absolute integer coefficient 88.
+All 180 children are accounted for. The two published words and the four new representatives have six different histograms.
+Every representative has 184 distinct sites on every three-board projection.
