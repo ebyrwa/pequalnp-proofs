@@ -1,0 +1,16 @@
+/mnt/e/Codex/pnp/dec10/six460/exact-audit/six460-triangle-1.txt: 460 distinct terms; 6 uniform axes; verified 46656 monomials. Integer histogram: -92=1764 -68=270 -44=5760 -20=4860 4=25200 28=4311 52=2160 76=2070 100=60 124=45 172=135 220=18 460=3
+/mnt/e/Codex/pnp/dec10/six460/exact-audit/six460-triangle-45.txt: 460 distinct terms; 6 uniform axes; verified 46656 monomials. Integer histogram: -164=5 -92=1500 -68=852 -44=6204 -20=4506 4=23178 28=5190 52=3906 76=972 100=130 124=123 148=26 172=37 220=18 268=9
+six460-triangle-1.txt 0 rank 5 augmented 5 tails 460
+six460-triangle-1.txt 1 rank 5 augmented 5 tails 460
+six460-triangle-1.txt 2 rank 5 augmented 5 tails 460
+six460-triangle-1.txt 3 rank 5 augmented 5 tails 460
+six460-triangle-1.txt 4 rank 5 augmented 5 tails 460
+six460-triangle-1.txt 5 rank 5 augmented 5 tails 460
+six460-triangle-45.txt 0 rank 5 augmented 5 tails 460
+six460-triangle-45.txt 1 rank 5 augmented 5 tails 460
+six460-triangle-45.txt 2 rank 5 augmented 5 tails 460
+six460-triangle-45.txt 3 rank 5 augmented 5 tails 460
+six460-triangle-45.txt 4 rank 5 augmented 5 tails 460
+six460-triangle-45.txt 5 rank 5 augmented 5 tails 460
+Bounds for one to sixteen boards: [4, 10, 28, 70, 184, 460, 1288, 3220, 8464, 21160, 59248, 148120, 389344, 973360, 2725408, 6813520]
+Every seed map is balanced, costs 46 per input, and adds four boards.
