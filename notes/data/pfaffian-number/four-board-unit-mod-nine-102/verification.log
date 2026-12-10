@@ -1,0 +1,7 @@
+14 labelled 85096 orbits 293
+passed 4435 colors 148
+38 labelled 547780 orbits 1401
+Both axes of every raw 14-term two-board unit formula have at least six singleton occurrences.
+Source singleton total and required opposite total: [(10, 14), (11, 15), (12, 14), (13, 15), (14, 15), (15, 17), (16, 17), (17, 17), (18, 15), (19, 20), (20, 20), (21, 21), (22, 22), (23, 22), (24, 22), (25, 23), (27, 22)]
+Minimum surviving three-axis total: 51
+PASS: four unit boards need at least 102 terms modulo nine.
