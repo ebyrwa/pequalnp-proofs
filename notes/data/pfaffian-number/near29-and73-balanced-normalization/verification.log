@@ -1,0 +1,6 @@
+536 raw length-29 margins. At most one label escapes cuts of size 10 or 11: {0: 491, 1: 45}
+Seven balanced margins have such a label. All 1995 one-row possibilities for a triple pair fail.
+In four balanced 72-term margins the 28- and 29-term cuts forbid every fivefold pair. The remaining margin is resolved by unique completion.
+72 raw length-73 margins. Nonzero code generators by weight: {0: 64, 1: 6, 4: 2} . Maximum singleton count: 13
+Every nonzero length-73 scalar defect has four sites on one line and exactly four singleton occurrences.
+Each raw length-29 formula has pair multiplicity at most two. Every raw length-73 formula admits an all-balanced representative of the same length.
