@@ -1,0 +1,4 @@
+The exceptional stabilizer permits all 12 independent orderings.
+All six vertices of the normalized cost polytope passed.
+16 disjoint branches cover all 512 possible sets of optimal tests.
+96 exact rational certificates prove a cost of at least 15/2.
