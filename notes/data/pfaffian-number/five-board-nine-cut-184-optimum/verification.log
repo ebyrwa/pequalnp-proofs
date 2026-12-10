@@ -1,0 +1,6 @@
+Normalized cuts 9 lines 6 common cuts per distinct active label pair {1: 18, 2: 18}
+All 640 signed grids covered: 512 equivalent to the first seed and 128 to the second.
+First seed: rank 18, and each side needs at least two extra dimensions. Lower bound 22.
+Second seed: rank 19. Every budget-21 completion is confined to 22 independent columns.
+The unique solution requires all 22 columns. Lower bound 22.
+Exactly 22 extra terms are needed in each orbit, giving 184 in total.
