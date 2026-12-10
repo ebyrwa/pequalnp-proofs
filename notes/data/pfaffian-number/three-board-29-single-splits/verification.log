@@ -1,0 +1,8 @@
+Of 35 balanced one-axis margins at length 29, four admit compatible signed embeddings.
+   [1, 3, 3, 3, 3, 3, 3, 3, 3, 4] 3
+   [2, 2, 2, 4, 2, 2, 4, 2, 4, 5] 1
+   [2, 2, 2, 4, 2, 2, 4, 3, 4, 4] 1
+   [2, 3, 3, 3, 3, 3, 3, 3, 3, 3] 3
+Eight completed embeddings: two require at least 40 terms; six end with 28 distinct single-atom groups.
+Of 72 raw four-board margins at length 73, 66 have no label missed by all 28/29 cuts and six have exactly one.
+Every raw three-board 29-formula is a split of a 28-term optimum. Every raw four-board 73-formula has zero grouped scalar defect on each board.
