@@ -1,0 +1,11 @@
+Orbit size 12 packing 1 vertex 0,0,0,0,0,0,0,0,0,0,1,1
+Orbit size 4 packing 3/4 vertex 0,0,0,0,0,0,0,0,0,1/2,1/2,1/2
+Orbit size 108 packing 3/4 vertex 0,0,0,0,0,1/2,0,0,1/2,0,1/2,1/2
+Orbit size 72 packing 1 vertex 0,0,0,0,0,1,0,0,1,0,0,1
+Orbit size 72 packing 4/5 vertex 0,0,0,0,1/5,2/5,0,2/5,1/5,1/5,2/5,0
+Orbit size 36 packing 11/16 vertex 0,0,1/4,0,0,1/4,0,0,1/4,0,1/2,1/2
+Orbit size 72 packing 3/4 vertex 0,0,1/2,0,0,1/2,0,0,1/2,0,0,1
+Orbit size 9 packing 4/5 vertex 0,1/5,1/5,0,1/5,1/5,0,1/5,1/5,0,1/5,1/5
+The exceptional integer cost patterns below 15/2 are [((1, 4, 4), (5, 5)), ((2, 3, 3), (5, 5)), ((2, 3, 4), (5, 5)), ((3, 3, 3), (4, 6)), ((3, 3, 3), (5, 5))]
+Fixed balanced signing labels on the 720 graph symmetries: {0: 234, 1: 320, 2: 135, 4: 30, 10: 1}
+All 385 fractional vertices passed. The general packing constant is 11/16.
