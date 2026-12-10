@@ -1,0 +1,5 @@
+Three coordinatewise distinct matchings evaluate to +460: [[3, 5, 3, 0, 1, 2], [4, 3, 4, 4, 3, 1], [5, 4, 1, 1, 2, 4]]
+Witness 1 vertices, edges, triangles: 36 18 0
+Triples reaching 228 (total, smallest class on each board): []
+Witness 45 vertices, edges, triangles: 17 16 10
+Triples reaching 228 (total, smallest class on each board): [(256, [16, 16, 16, 16, 16, 16]), (256, [16, 16, 16, 16, 16, 16]), (256, [16, 16, 16, 16, 16, 16])]
