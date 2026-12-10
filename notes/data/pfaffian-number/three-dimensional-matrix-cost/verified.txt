@@ -1,0 +1,9 @@
+Orbit size  12, cover mass 1, remaining mass 1
+Orbit size   4, cover mass 1/2, remaining mass 1
+Orbit size 108, cover mass 1, remaining mass 1
+Orbit size  72, cover mass 3/2, remaining mass 3/2
+Orbit size  72, cover mass 3/4, remaining mass 21/20
+Orbit size  36, cover mass 3/4, remaining mass 1
+Orbit size  72, cover mass 7/6, remaining mass 4/3
+Orbit size   9, cover mass 8/15, remaining mass 16/15
+The rank-four example has scalar minimum 9 and matrix cost at most 16 at d=2.
