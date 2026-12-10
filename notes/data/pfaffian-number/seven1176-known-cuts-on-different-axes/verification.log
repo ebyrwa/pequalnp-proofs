@@ -1,0 +1,11 @@
+Distinct corner tables and lowest certified total: 6 34091/29
+old12 self-maps / starting partitions / full partitions / smallest spread: 720 7 46 14
+Distinct corner tables and lowest certified total: 2 1212
+(1, 0, 0, 3) self-maps / starting partitions / full partitions / smallest spread: 240 7 16 30
+Distinct corner tables and lowest certified total: 3 3548/3
+(1, 0, 3, 4) self-maps / starting partitions / full partitions / smallest spread: 11520 10 256 14
+Distinct corner tables and lowest certified total: 2 1180
+(45, 0, 0, 3) self-maps / starting partitions / full partitions / smallest spread: 16 2 2 14
+Distinct corner tables and lowest certified total: 2 31760/27
+(45, 0, 3, 4) self-maps / starting partitions / full partitions / smallest spread: 48 2 2 14
+All ten distinct tables are certified. Minimum lower bound 34091/29; every integral length is at least 1176.
