@@ -1,0 +1,3 @@
+All detecting one-board supports agree modulo 3 and 6.
+Modulo 2 all detecting supports are full; modulo 4 an empty detecting support occurs.
+Verified explicit order-four witnesses and the integral four-term identity for twice the target.
