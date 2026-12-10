@@ -1,0 +1,17 @@
+Three balanced terms: 7200 modular templates; minimum 23 positions, attained 14 times.
+Stage 1: 63 color and weight histograms, up to board permutations.
+Sorted singleton margins with 127 cuts: 16714 raw, 1205 orbits.
+9945 odd margins
+Stage 3: 13 histogram orbits admit heavy-label placements on all three boards.
+Stage 4, projection 0 : 179 role states and 2133 tests.
+Stage 4, projection 1 : 381 role states and 9906 tests.
+Histogram 4 has 0 compatible triples.
+Histogram 5 has 0 compatible triples.
+Histogram 8 has 0 compatible triples.
+Histogram 9 has 0 compatible triples.
+Histogram 10 has 0 compatible triples.
+Histogram 11 has 0 compatible triples.
+Histogram 12 has 0 compatible triples.
+Stage 5: zero compatible triples in all seven remaining histogram orbits.
+Positive control: 216 matching coefficients and six pair checks passed.
+PASS: three boards require at least 42 terms with coefficients ±1/8 or ±1/4.
