@@ -1,0 +1,22 @@
+{
+  "design.py": "b412d80f570b6fe47f5de94ef2780db1e4fabfd30e8df23b445aa337679dff16",
+  "edgeclasses.py": "69dfc8adc3015a394a796a430c60a3c179529a1a1a3187fb96819404604b23ff",
+  "fiveflags.py": "733d63bb2c76d7f90c9b6d07a5063039dc877a537ea418ef303c082677058a15",
+  "general.py": "6be9a545ad9b6fb272d7042572e977f7bffb6da3e37de43d0f67398135cebe38",
+  "geometry.py": "eea8647035e6f392d32db64a636825890492c863062f38d6a7ae48b4c6277974",
+  "materialize.py": "4e64caa9468e5a97879c54617fd4816dcfa0d335ec8382709d652291952ce8e7",
+  "multi.py": "9b86527c65a51fcbeab96544c3fd26790f00d848a5c6f386b76dd049393fcf19",
+  "upstream.py": "62820302c44baadd5effe95640b94f187be962e8fc31254786b0d09670bfe675",
+  "verify.py": "b867be627acf44aa465859556dce22c505b32bc73a1f18e371e3fa84b43d4b48",
+  "axes.cpp": "bc1280cde83fe8944253f8e12d2fff2a58e40e2d0b6189a06b7eb6a03713280c",
+  "fibers2.cpp": "68a1ce93364831487ee0dc6e822c9a7cb5b34e6d640bd53378373e3f0c94dfb4",
+  "joint.cpp": "94e51d45ede0e54793e6dfaceff056edd1ab694ab90bb55bb59b6c245c9108ee",
+  "README.md": "d68582de779c3b120bb1703f52b2a336515eaf493015fa265393f23ad767e5ed",
+  "loose-triple-certificate/loose-triples.json": "820a35aeb9c554061315e209ab367a1270b0bad007da683104be3b32a07ad08b",
+  "loose-triple-certificate/output.txt": "202774cedbc8998e4db1f1742ce9a8a65dbc8d8ee559c766a3cfb57911a0a40f",
+  "loose-triple-certificate/pair-tables.dat": "3f9bb4243273891db80debcf696f26acfeb2b9298e7d35cc3c399a99a89ece57",
+  "loose-triple-certificate/README.md": "b3a13fa3f09e5477e595c6dba213eb1693f95b1494f2d3bf4ba3be69e7106bca",
+  "loose-triple-certificate/SHA256SUMS": "1cf01f5c9065e65c0066e75c5a84c89083892e08d037b244f800bab5527605ba",
+  "loose-triple-certificate/verify.py": "cf78f9470cf20ddc7193d30f404c94d011eca367652fe489875e6537ee4c77ef",
+  "verification.log": "0ee7fb913d8b6c53c72b51750c670290353e082f944a428ea17d3ffe095d9b8e"
+}

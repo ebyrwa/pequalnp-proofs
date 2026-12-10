@@ -1,0 +1,122 @@
+parent orbits 8
+Exhaustive single-axis degree orbits 18
+options 0
+options 1
+options 2
+options 3
+options 4
+options 5
+options 6
+options 7
+solutions 1 nodes 13
+pair 0 3 FEASIBLE 13
+solutions 1 nodes 46
+pair 1 3 FEASIBLE 46
+solutions 1 nodes 63
+pair 2 3 FEASIBLE 63
+solutions 1 nodes 122
+pair 3 3 FEASIBLE 122
+solutions 1 nodes 452
+pair 3 4 FEASIBLE 452
+solutions 1 nodes 20
+pair 3 5 FEASIBLE 20
+solutions 1 nodes 44
+pair 3 6 FEASIBLE 44
+solutions 1 nodes 9
+pair 3 7 FEASIBLE 9
+solutions 0 nodes 500
+pair 4 4 UNKNOWN 500
+positive [(0, 3), (1, 3), (2, 3), (3, 3), (3, 4), (3, 5), (3, 6), (3, 7)] unknown [(4, 4)]
+Exhaustive single-axis degree orbits 18
+seq 1996 1996 tight edges [ 0  1  8 11 12] [ 0  1  8 11 12]
+compatible vectors 3840 adjacency kinds 631 edge counts Counter({4: 80, 3: 72, 6: 64, 9: 16, 7: 8, 1: 1})
+solutions 0 nodes 1
+orbit 28 46 256 INFEASIBLE 1
+solutions 0 nodes 1
+orbit 28 48 256 INFEASIBLE 1
+solutions 1 nodes 2
+orbit 35 46 256 FEASIBLE 2
+solutions 0 nodes 1
+orbit 35 48 256 INFEASIBLE 1
+solutions 1 nodes 2
+orbit 36 36 64 FEASIBLE 2
+solutions 0 nodes 1
+orbit 40 40 256 INFEASIBLE 1
+solutions 1 nodes 7
+orbit 49 289 64 FEASIBLE 7
+solutions 0 nodes 1
+orbit 54 58 256 INFEASIBLE 1
+solutions 0 nodes 1
+orbit 54 121 256 INFEASIBLE 1
+solutions 0 nodes 1
+orbit 56 56 256 INFEASIBLE 1
+solutions 0 nodes 1
+orbit 56 81 256 INFEASIBLE 1
+solutions 0 nodes 1
+orbit 58 54 256 INFEASIBLE 1
+solutions 0 nodes 1
+orbit 58 83 128 INFEASIBLE 1
+solutions 0 nodes 22
+orbit 66 320 32 INFEASIBLE 22
+solutions 1 nodes 3
+orbit 66 386 32 FEASIBLE 3
+solutions 0 nodes 1
+orbit 83 58 128 INFEASIBLE 1
+solutions 1 nodes 2
+orbit 83 121 128 FEASIBLE 2
+solutions 0 nodes 1
+orbit 85 63 256 INFEASIBLE 1
+solutions 1 nodes 2
+orbit 85 92 128 FEASIBLE 2
+solutions 0 nodes 18
+orbit 320 66 32 INFEASIBLE 18
+solutions 1 nodes 6
+orbit 320 90 32 FEASIBLE 6
+solutions 0 nodes 1
+orbit 850 850 16 INFEASIBLE 1
+solutions 0 nodes 1
+orbit 850 874 16 INFEASIBLE 1
+solutions 0 nodes 1
+orbit 850 917 64 INFEASIBLE 1
+solutions 0 nodes 1
+orbit 850 1848 16 INFEASIBLE 1
+solutions 0 nodes 1
+orbit 850 1859 16 INFEASIBLE 1
+solutions 0 nodes 1
+orbit 917 850 64 INFEASIBLE 1
+solutions 0 nodes 8
+orbit 917 917 16 INFEASIBLE 8
+solutions 0 nodes 1
+orbit 917 927 16 INFEASIBLE 1
+solutions 0 nodes 8
+orbit 917 1784 16 INFEASIBLE 8
+solutions 1 nodes 2
+orbit 917 1810 16 FEASIBLE 2
+accepted 720 of 3840
+Exhaustive single-axis degree orbits 18
+identical-pair compatible triples 16
+homogeneous configuration 328 [917, 1810] [6, 13, 14, 9, 12] [13, 9, 6, 14, 12] [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 1]]
+consistent labeled triples 4096 of 373248000 usable pair states 16
+Exhaustive single-axis degree orbits 18
+solutions 2 nodes 3
+counts FEASIBLE 3 0 0 0 10 0 12 12 9 0 6 12 6 5 4 11 0 0 0 0 0 0 0 0 0 6 0 12 6 10 0 12 12 5 9 4 11 0 0 0 0 0 0
+
+Every viable directed flag pair is a relabeling of the tested pair. Exactly 32 labeled integer tables remain.
+(0, 0, 0) 2 348 368 20
+(0, 0, 1) 2 348 368 20
+(0, 0, 2) 4 714 736 22
+(0, 0, 3) 4 716 736 20
+(0, 0, 4) 4 716 736 20
+(0, 0, 5) 4 714 736 22
+(0, 0, 6) 2 348 368 20
+(0, 0, 7) 2 348 368 20
+(0, 1, 1) 2 348 368 20
+(0, 1, 2) 12 2140 2208 68
+(0, 1, 5) 4 714 736 22
+(0, 1, 6) 2 348 368 20
+(1, 1, 1) 2 348 368 20
+(1, 1, 2) 12 2136 2208 72
+(1, 1, 5) 4 714 736 22
+(1, 1, 6) 2 348 368 20
+Verified every one of the 32^3 labelled choices through 16 symmetry classes.
+The eight- and nine-board lower bounds are 2883 and 7209 for targets of order three or six.
