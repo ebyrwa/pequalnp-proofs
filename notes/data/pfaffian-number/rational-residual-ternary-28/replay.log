@@ -1,0 +1,6 @@
+The C++ enumeration regenerated all 52 fourteen-pair supports.
+52 fourteen-pair supports; 16 full-support formulas, all quarter-integral.
+96 minimal ternary cuts, all with integer zero-pattern lifts.
+Shortest lift norms by cut size: [((6, 6), 15), ((8, 2), 15), ((11, 8), 66)]
+560 triples excluded; 15 exact blocks; eight rare-label classes; 23 integer branches.
+PASS: a tensor congruent to a nonzero scalar times the target modulo three requires at least 4, 10, 28 terms on one, two, three boards.
