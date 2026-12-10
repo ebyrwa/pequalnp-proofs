@@ -1,0 +1,26 @@
+All 53 rational elimination traces remain valid away from [2, 3]
+Verified 286 unsigned line patterns and the interval -118 <= D <= 80, D = 2 mod 3.
+The four-, five-, and six-board bounds also hold in prime characteristics of at least 113.
+size 13 states 34 pair tables 34
+consistency triples 332 normalized nonbalanced weights [-1, 0, 1, 2, 3, 4, 5, 6, 7, 8]
+extremes -1 ((0, 4, 1, 2, 0, 0, 1, 0), (4, 0, 0, 3, 0, 0, 0, 1), (0, 1, 4, 2, 0, 1, 0, 0), ((1, 0), (0, 1)), ((1, 1), (1, 1)), ((0, 1), (1, 0)), (0, 2), (3, 0), (0, 2)) 8 ((4, 0, 0, 3, 0, 0, 0, 1), (4, 0, 0, 3, 0, 0, 0, 1), (4, 0, 0, 3, 0, 0, 0, 1), ((1, 1), (1, 1)), ((1, 1), (1, 1)), ((1, 1), (1, 1)), (3, 0), (3, 0), (3, 0))
+size 14 states 150 pair tables 32
+consistency triples 97288 normalized nonbalanced weights [-3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8]
+extremes -3 ((0, 3, 3, 3, 0, 0, 0, 0), (0, 3, 3, 3, 0, 0, 0, 0), (0, 3, 3, 3, 0, 0, 0, 0), ((1, 0), (1, 0)), ((1, 0), (1, 0)), ((1, 0), (1, 0)), (1, 2), (1, 2), (1, 2)) 8 ((0, 4, 2, 3, 0, 0, 0, 0), (4, 0, 0, 5, 0, 0, 0, 0), (0, 2, 4, 3, 0, 0, 0, 0), ((0, -1), (1, 1)), ((1, 1), (1, 1)), ((1, 1), (1, -1)), (1, 2), (3, 0), (1, 1))
+13 5 possible 2-axis pairs [149] of 225; minimum required BBB incidences 304 available 792
+13 7 possible 2-axis pairs [109] of 225; minimum required BBB incidences 464 available 792
+13 11 possible 2-axis pairs [7] of 225; minimum required BBB incidences 872 available 792
+13 13 possible 2-axis pairs [1] of 225; minimum required BBB incidences 896 available 792
+13 17 possible 2-axis pairs [0] of 225; minimum required BBB incidences 900 available 792
+14 5 possible 2-axis pairs [225, 225, 225, 225, 225, 225, 225, 225, 225, 225, 225, 225, 225, 225, 225] of 225; minimum required BBB incidences 0 available 756
+14 7 possible 2-axis pairs [225, 225, 225, 225, 225, 225, 225, 225, 225, 225, 225, 225, 225, 225, 225] of 225; minimum required BBB incidences 0 available 756
+14 11 possible 2-axis pairs [225, 225, 225, 225, 225, 225, 225, 225, 225, 225, 225, 225, 225, 225, 225] of 225; minimum required BBB incidences 0 available 756
+14 13 possible 2-axis pairs [52, 52, 50, 48, 47, 50, 46, 52, 43, 54, 50, 41, 43, 40, 48] of 225; minimum required BBB incidences 684 available 756
+14 17 possible 2-axis pairs [6, 6, 2, 6, 2, 6, 2, 2, 2, 2, 2, 2, 2, 2, 2] of 225; minimum required BBB incidences 876 available 756
+Excluded histogram 13 in characteristic 7
+Excluded histogram 13 in characteristic 11
+Excluded histogram 13 in characteristic 13
+Excluded histogram 13 in characteristic 17
+Excluded histogram 14 in characteristic 13
+Excluded histogram 14 in characteristic 17
+The lower bounds 113, 303, and 811 hold in characteristic zero and every prime characteristic at least 13.
