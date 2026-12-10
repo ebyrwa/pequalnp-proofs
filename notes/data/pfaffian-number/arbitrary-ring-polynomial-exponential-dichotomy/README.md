@@ -1,0 +1,32 @@
+# When do signed permanent formulas have polynomial or exponential growth?
+
+Fix a commutative ring R with identity and a nonzero scalar r. Let h(n,r) be the minimum number of signed determinant products giving r times the permanent product on n independent K₃,₃ boards. The following statements cover all additive orders of r.
+
+* A formula on n boards exists exactly when **2ʲr belongs to 4ʲR for every j=1,…,n**. Whenever it exists, four specified signing labels per board suffice.
+* If r has additive order 2ᵈ, existence on d−1 boards is sufficient for existence on all boards (take the zero-board condition as automatic). Whenever an n-board formula exists, it needs at most **Σⱼ₌₀ᵐ 3ʲ binom(n,j)** terms, where m=min(n,d−1). Thus every such scalar that admits formulas on all boards has polynomially bounded size and exponential rate one.
+* If r has infinite additive order, or its finite additive order has an odd prime factor, then every n-board formula needs at least **4(5/2)ⁿ⁻¹** terms with coefficients c such that 2c≠0. If formulas exist on all boards, they grow exponentially, with 4ⁿ as an explicit upper bound.
+* More generally, **every** n-board formula with 2r≠0 needs at least **2n+2 coefficients c with 2c≠0**. In particular, the polynomially bounded cases with r of order greater than two grow at least linearly.
+
+Among nonzero scalars admitting formulas on every board count, **polynomially bounded size is equivalent to having finite additive order a power of two**. This holds even in rings with zero divisors and without assuming that r itself has successive halves. For example the order-four case, whenever attainable, has minimum 2n+2. [Exact order-four theorem](https://github.com/ebyrwa/pequalnp-proofs/blob/8f29468d3830a0e0738cd0b9343e8960011d67b5/notes/data/pfaffian-number/order-four-all-rings-exact-linear/README.md) · [Examples with every positive polynomial growth degree](https://github.com/ebyrwa/pequalnp-proofs/blob/76c94ce3845bc2e4e95dd1592e4fbbdeae2a28de/notes/data/pfaffian-number/critical-dyadic-polynomial-degree/README.md)
+
+## Existence and a four-label construction
+
+Normalize the first matching sign on each board to +1. The sum of the six matching coordinates minus four times the first coordinate takes values divisible by four on every signing, since every signing has odd negative parity. Its value at the permanent column u of six ones is two. Applying this functional at j boards and evaluating the first matching elsewhere gives the necessary ideal containments. The full signing lattice gives the same necessity. [Integer signing lattice](https://github.com/ebyrwa/pequalnp-proofs/blob/9dcf35a7ac69ff81f9f4a36a062113985c74b533/notes/data/pfaffian-number/signing-smith-form-and-precision/SMITH.md)
+
+For sufficiency, choose three distinct matchings other than the first. Let a,b,c be the signs with one negative at each of these respective matchings, and let e be negative at all three. Then 2u=a+b+c−e, and 2(u−a)=−a+b+c−e.
+
+Expand r times the n-fold tensor product of u=a+(u−a). For each term with j>0 marked differences choose a scalar vⱼ satisfying 4ʲvⱼ=2ʲr. The tensor of the j differences has entries divisible by 2ʲ. Hence its multiplication by r agrees with its multiplication by 2ʲvⱼ. Replace the marked factors by 2(u−a) and use the coefficient vⱼ. Unmarked factors stay equal to a. The term with no differences has coefficient r. This is an explicit formula using at most four choices per board and proves sufficiency.
+
+If 2ᵈr=0, every term with j≥d vanishes before the replacement and can be omitted. All remaining output words differ from the all-a word on at most m coordinates, with three alternatives at each coordinate. This proves the polynomial count. Beyond d−1 all ideal conditions are automatic. This extends the corresponding cyclic-ring construction to arbitrary commutative rings. [Earlier construction at powers of two](https://github.com/ebyrwa/pequalnp-proofs/blob/bffab244580e348e4c8a60d535ef89d64175b46b/notes/data/pfaffian-number/scaled-two-power-polynomial-formulas/README.md)
+
+## Counting active coefficients
+
+Call a coefficient active here if 2c≠0. Every inactive term has constant value at every matching tuple. The two-matching rank theorem gives at least 2n+1 active terms whenever 2r≠0. Equality requires an odd determinant of a binary matrix of size 2n+1 that annihilates 2r. Thus the bound is already 2n+2 when 2r has even or infinite additive order. On one board, equality at three active terms is impossible for any nonzero 2r. Every odd determinant of a binary 3-by-3 matrix is +1 or −1, neither of which can annihilate a nonzero scalar. [Two-matching rank argument](https://github.com/ebyrwa/pequalnp-proofs/blob/8f29468d3830a0e0738cd0b9343e8960011d67b5/notes/data/pfaffian-number/order-four-all-rings-exact-linear/README.md)
+
+For each unordered pair of matchings i,j, put f=u−2eᵢ−2eⱼ on the first board. It has target value two and every surviving signing has integer value ±4. The fifteen such cuts count any given normalized signing at most six times. One way to see the count is to add the all-ones trace as a sixteenth sign covector. These are the even-parity sign words up to global sign. Each normalized odd signing has exactly six even neighbors at Hamming distance one up to global sign; the other even signings give zero dot product. The verifier checks the full incidence design directly.
+
+Each ordinary cut has target scalar 2r on the remaining boards. A surviving active term in that cut came from an active original coefficient, because its projected coefficient is ±4c before like terms are collected. If equal projected sites combine, every active resulting coefficient still requires at least one active original term. Thus if every child requires L active terms, the parent requires at least 15L/6. Apply this recurrence through n−1 boards and then use the one-board lower bound of four. It applies whenever 2ⁿr≠0, including every n for infinite-order scalars and scalars of order with an odd prime factor.
+
+The resulting 4(5/2)ⁿ⁻¹ is at least 2n+2 for all positive n. The remaining case for the universal 2n+2 statement is finite, nonzero odd order of 2r. Here every further doubling is nonzero, so the same exponential estimate applies. This completes the dichotomy and the uniform active-coefficient bound.
+
+Run `python3 -B verify.py` to check the cut counts, the binary determinant test, and the four-label construction in examples including rings in which r has no half.
