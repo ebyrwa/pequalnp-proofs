@@ -1,0 +1,23 @@
+Checked all 729 local costs. Balanced groups need zero singletons. Other groups need at most two.
+The balanced dictionary has 15 four-label circuits. Every circuit has three disjoint ordinary blocks.
+Input 1787 surviving 110 singleton totals [(np.int64(0), 12), (np.int64(5), 6), (np.int64(6), 25), (np.int64(7), 5), (np.int64(8), 26), (np.int64(9), 2), (np.int64(10), 9), (np.int64(12), 10), (np.int64(13), 1), (np.int64(14), 2), (np.int64(16), 3), (np.int64(17), 1), (np.int64(18), 3), (np.int64(19), 1), (np.int64(20), 1), (np.int64(21), 1), (np.int64(22), 2)]
+All 12 possible balanced margins have degree at most 20 and total at least 66 on each four-label circuit.
+Mixed boards / surviving signature multisets / mixed margins / balanced margins
+2 15693 89 12
+3 3837 65 2
+4 0 0 0
+5 0 0 0
+Two-mixed signature categories {'uniform': 9052, 'rejected': 6641}
+All 3,837 three-mixed signatures fail the balanced pair-cell test. At least three of five boards are balanced.
+With exactly two mixed boards, every balanced board has degrees (18 x 9,20) or (18 x 8,19,19).
+536 raw length-29 margins. At most one label escapes cuts of size 10 or 11: {0: 491, 1: 45}
+Seven balanced margins have such a label. All 1995 one-row possibilities for a triple pair fail.
+In four balanced 72-term margins the 28- and 29-term cuts forbid every fivefold pair. The remaining margin is resolved by unique completion.
+72 raw length-73 margins. Nonzero code generators by weight: {0: 64, 1: 6, 4: 2} . Maximum singleton count: 13
+Every nonzero length-73 scalar defect has four sites on one line and exactly four singleton occurrences.
+Each raw length-29 formula has pair multiplicity at most two. Every raw length-73 formula admits an all-balanced representative of the same length.
+All 15 maximum neighbors recovered. All 105 neighbor pairs meet in 16 positions. Three distinct 70-term optima have sum weight at least 34.
+Heavy pair at least five, complete-search nodes. One- and two-marked boards: 100 Two two-marked boards: 6
+Only three one-marked boards can have a fivefold triple, at their unique heavy labels. Its multiplicity is at most five.
+Mixed degree profiles checked by class: {'distance4': 76, 'distance1': 12, 'two dependent': 6, 'two independent': 4}
+Two mixed boards are impossible. A length-182 representative has at least FOUR fully balanced boards.
