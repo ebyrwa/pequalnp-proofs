@@ -1,0 +1,9 @@
+14 labelled 85096 orbits 293
+passed 4435 colors 148
+38 labelled 547780 orbits 1401
+Excluded residual triple 1329 1381 1381 with possible pair overlaps [6]
+Excluded residual triple 1334 1381 1381 with possible pair overlaps [2, 6]
+The fifteen small candidate triples all fail. A 38-term formula needs at least 53 singleton occurrences.
+A 40-term unit formula needs at least 33 singleton occurrences.
+Minimum ordinary-cut demand by source singleton total: [(28, 605), (29, 608), (30, 609), (31, 620), (32, 629), (33, 636), (34, 649), (35, 660), (36, 669), (37, 688), (38, 706), (39, 717), (42, 729), (43, 740)]
+PASS: four unit boards require at least 104 terms modulo nine.
