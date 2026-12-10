@@ -1,0 +1,10 @@
+vertex 0001001011 / 1 orbit 15 certified packing 1
+vertex 0001010111 / 1 orbit 72 certified packing 1
+vertex 0002011112 / 2 orbit 180 certified packing 3/4
+vertex 0011101011 / 2 orbit 15 certified packing 3/4
+vertex 1111111111 / 4 orbit 1 certified packing 5/8
+minimal cut and representation supports: 15 87
+exact square systems: 12856 total vertices: 283
+sharp raw join bound for two four-board sources: 490
+nonzero support sizes of a balanced signing evaluation annihilating u: [6, 9]
+All four marked maps of the canonical star send u to its third tensor power.
