@@ -1,0 +1,6 @@
+4 boards: 81 sample terms and 73 correction terms.
+witness-4-154-16.txt: 154 distinct terms, 1296 matching coefficients each equal 16/16.
+5 boards: 243 sample terms and 291 correction terms.
+witness-5-534-32.txt: 534 distinct terms, 7776 matching coefficients each equal 32/32.
+6 boards: 729 sample terms and 1081 correction terms.
+witness-6-1810-64.txt: 1810 distinct terms, 46656 matching coefficients each equal 64/64.
