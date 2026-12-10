@@ -1,0 +1,5 @@
+split 0 acting group 1296 menu triples 8 orbits 14 labeled supports 18432 fixed-menu sizes [(18, 2), (54, 3), (108, 1), (162, 5), (216, 1), (324, 1), (648, 1)]
+split 1 acting group 144 menu triples 216 orbits 66 labeled supports 497664 fixed-menu sizes [(2, 2), (4, 2), (6, 6), (12, 9), (18, 12), (24, 1), (36, 19), (72, 13), (144, 2)]
+split 2 acting group 48 menu triples 1944 orbits 134 labeled supports 4478976 fixed-menu sizes [(2, 4), (4, 12), (6, 16), (8, 5), (12, 38), (24, 49), (48, 10)]
+split 3 acting group 48 menu triples 5832 orbits 96 labeled supports 13436928 fixed-menu sizes [(2, 1), (6, 9), (8, 1), (12, 22), (16, 2), (24, 41), (48, 20)]
+total physical orbits 310 total labeled supports 18432000
