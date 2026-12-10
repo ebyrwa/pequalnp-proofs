@@ -1,0 +1,4 @@
+At n=16384, t=1024 the certified ratio exceeds 132167/100000.
+At n=65536, t=4096 the certified ratio exceeds 187653/100000.
+At n=100000, t=6250 the certified ratio exceeds 195432/100000.
+Verified the critical lower ratio exceeds 2.12817 and the ratio at slope 49/800 exceeds 1.13351.
