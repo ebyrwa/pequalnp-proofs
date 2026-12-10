@@ -1,0 +1,8 @@
+One-axis minors: the only nonsaturated independent subsets are the 16 size-six blocks, each of index two.
+Four-term cuts: all 20 candidate supports have three singleton occurrences.
+All square minors on the three variable edge columns of the bipartite cube are 0 or ±1.
+Input: 57 histograms, 314 margins and 587980 rooted triples.
+Possible fractional roots: 282 and detailed configurations: 6359
+Shapes: {((2, 2), (2, 2), (2, 2)): 1, ((2, 2), (2, 2), (3, 1)): 40, ((2, 2), (2, 2), (5, 1)): 15, ((2, 2), (3, 1), (3, 1)): 941, ((3, 1), (3, 1), (3, 1)): 5362}
+Index-two exceptions: 6 raw residue supports meeting the count bounds: 2 binary dependencies: 0.
+PASS: all scaled weights 8c must be integers on a minimal real support in the supplied checkpoint.
