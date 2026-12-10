@@ -1,0 +1,19 @@
+k 2 cancels 0 count 24
+k 2 cancels 1 count 36
+k 2 cancels 2 count 24
+k 3 cancels 0 count 1977
+k 3 cancels 1 count 2043
+k 3 cancels 2 count 102
+k 3 cancels 3 count 36
+k 4 cancels 0 count 91545
+k 4 cancels 1 count 8892
+k 4 cancels 2 count 4261
+k 4 cancels 3 count 1018
+k 4 cancels 4 count 270
+ternary size 2 projective relations 42 eligible orientations 24
+ternary size 3 projective relations 2079 eligible orientations 36
+ternary size 4 projective relations 52993 eligible orientations 270
+alternate supports by number of new sites {2: 24, 3: 36, 4: 270}
+integer identities with 45 terms 330
+distinct support orbits including the seed 307
+orbit intersections by size {1: 283, 2: 24}
