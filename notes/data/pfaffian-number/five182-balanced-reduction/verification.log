@@ -1,0 +1,7 @@
+U: short-code dimension 6, true-kernel dimension 5, 1 independent heavy columns, ordinary distance 3.
+V: short-code dimension 7, true-kernel dimension 5, 2 independent heavy columns, ordinary distance 2.
+Four size-73 ordinary cuts through heavy label 8 cover every label except 9.
+Four size-73 ordinary cuts through heavy label 9 cover every label except 8.
+True-kernel distance 4. Three factors give distance 64; four give distance 256.
+At least three V boards: at most three visible lines, intermediate remainder weight at most 26.
+The finite inputs for the all-balanced length-182 reduction pass.
