@@ -1,0 +1,2 @@
+'JointCutPairs.mixedPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointCutPairs.ternaryMixedPair' depends on axioms: [propext, Classical.choice, Quot.sound]
