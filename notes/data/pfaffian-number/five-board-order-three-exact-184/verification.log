@@ -1,0 +1,6 @@
+One-axis ranks checked for all four-, five-, and six-label subsets.
+Scalar-code profiles (mixed, distance bound): [((False, 0), 7), ((False, 1), 2), ((False, 4), 2), ((True, 0), 9119), ((True, 1), 6), ((True, 4), 320)]
+Eight distance-one profiles, six mixed ones with at least 18 singletons; their pair-cell ceiling is 8.
+Eleven balanced cut assignments; both with a nonzero matching image have injective leading codes.
+The distinguished pair on any two localized pure axes has at most six terms.
+All checks passed.
