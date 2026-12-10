@@ -1,0 +1,8 @@
+3,459 canonical modular candidates. 3,047 force a zero coefficient, 410 have unique full-support weights, and two have one-parameter families.
+Varying coefficient colors: [((3, 2, 1, 9), (0, 2, 0, 2), 4), ((3, 3, 1, 8), (0, 2, 0, 2), 4)] largest absolute fixed weight in quarter units: 3
+Length 43 : 26 histograms excluded below 44 singleton occurrences.
+Length 44 : 13 histograms excluded below 43 singleton occurrences.
+Length 45 : 5 histograms excluded below 42 singleton occurrences.
+Length 46 : 2 histograms excluded below 41 singleton occurrences.
+Large primes: the odd part of every minor is at most 131072; every lifted scalar has absolute value at most 216064.
+PASS: for lengths 43 through 46 in characteristic zero and primes above 216064, the length plus the number of singleton occurrences is at least 87.
