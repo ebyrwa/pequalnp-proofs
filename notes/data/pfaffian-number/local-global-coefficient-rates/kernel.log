@@ -1,0 +1,2 @@
+'SignedDeterminants.patch_scaled_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDeterminants.patch_coordinate_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
