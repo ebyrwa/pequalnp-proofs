@@ -1,0 +1,5 @@
+Both one-to-four maps send the target to its fourth tensor power over F3.
+Matrix row sums: [400, 328, 328, 328, 336, 336, 336, 328, 328, 328]
+Exact upper bound on one seven-board substitution: 784324170/2330221
+Strict upper bound on its per-board rate: 2.637443
+Previous certified cubed rate: 75509293248/4115708239
