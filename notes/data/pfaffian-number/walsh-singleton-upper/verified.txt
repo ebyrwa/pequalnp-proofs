@@ -1,0 +1,2 @@
+Checked all 512 edge signings, 8 samples and 8 Walsh coefficients.
+Mean sample cost 6/8. Nonconstant Walsh coefficients cost 1,1,1,1,2,2,2.
