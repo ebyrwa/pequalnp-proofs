@@ -1,0 +1,36 @@
+{
+  "files": {
+    "check_growth.py": {
+      "bytes": 3166,
+      "sha256": "f1d905d4d7c812ad9b862d1e94eac03ced7478584480569b86a184a1aff898b0"
+    },
+    "five184-0.txt": {
+      "bytes": 2554,
+      "sha256": "0ae2e5323044346cc62fed8721928039668a8f7afdbd3ac53e9d403e11d1052e"
+    },
+    "five184-12.txt": {
+      "bytes": 2558,
+      "sha256": "755e51a78e7fbaab8915f945a4bb971f2bab0107702b2d20fc684dc83fda094e"
+    },
+    "lift-best.json": {
+      "bytes": 1604,
+      "sha256": "761c4a89591d53c3bea9cb9ef1197c4bc71a32937a7888c18f522b0e993ba6cb"
+    },
+    "README.md": {
+      "bytes": 4086,
+      "sha256": "44dd11bdbac58dcec1bbb5cbf9956d93d60f6d7a7880a5fac9700652d06a850c"
+    },
+    "verification.log": {
+      "bytes": 451,
+      "sha256": "a592c858ea31cd1575779518d15c35da8f44b1bbec24cb12842c7fcfa9518bcc"
+    },
+    "verified-growth.log": {
+      "bytes": 309,
+      "sha256": "ca5a23c0365bd17eedf0947b152f3eba988fd51bb831cc7d11689d1936486cb0"
+    },
+    "verify.py": {
+      "bytes": 1196,
+      "sha256": "1a2078fd419f7653078e7a4eea2c3f39e7f7373255d9d027683fa21b9e3da617"
+    }
+  }
+}
