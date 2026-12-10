@@ -1,0 +1,5 @@
+Projected row types (size-6 entries, size-9 entries, tight cuts): [((0, 0, 6), 120), ((0, 1, 10), 16), ((1, 0, 10), 240), ((2, 0, 11), 720), ((3, 1, 13), 320), ((4, 0, 12), 240), ((4, 0, 13), 240), ((6, 2, 14), 240), ((10, 6, 15), 16)]
+Parent column types (size-6 entries, size-9 entries): [((3, 1), 320), ((4, 0), 240), ((5, 3), 960), ((6, 2), 3120), ((8, 4), 720), ((10, 6), 16)]
+At least 153 tight double cuts require 12399 singleton occurrences.
+Exact available singleton occurrences: 12312
+PASS: five real boards require at least 305 terms.
