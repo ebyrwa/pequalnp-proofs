@@ -1,0 +1,8 @@
+Board permutation stabilizers: 12 120
+Board double cosets 0 0 [(0, 12), (2, 72), (26, 36)]
+Maxima I/M/(I+M): 88 88 176 minimum signed sum length 192 all 7,776 coefficients verified.
+Board double cosets 0 1 [(0, 120)]
+Maxima I/M/(I+M): 84 84 168 minimum signed sum length 200 all 7,776 coefficients verified.
+Board double cosets 1 1 [(0, 120)]
+Maxima I/M/(I+M): 76 76 152 minimum signed sum length 216 all 7,776 coefficients verified.
+Every pairwise intersecting five-edge family in K6 is a star. There are six such families and no intersecting six-edge family.
