@@ -1,0 +1,5 @@
+243 exact lifts. All nonzero target and signing evaluations are signed powers of two.
+25,967 initial degree vectors. The relaxed signed test returns the original 116.
+One balanced type N. The only exceptional pair fails the nine-cut intersection.
+All 128 pair types cover every occupied cell except possibly (0,0) by tight rectangles.
+The scaled five-board target requires at least 182 terms.
