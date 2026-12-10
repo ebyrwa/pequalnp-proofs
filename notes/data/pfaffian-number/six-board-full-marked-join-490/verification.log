@@ -1,0 +1,6 @@
+Exact Normaliz enumeration agrees with the archived cone.
+96 minimal cuts, 828 minimal representations, 35,421 finite vertices, 132 orbits.
+Every vertex packs at least 5/8. Equality permits only two vertex orbits.
+The 60 star difference rank sums are {50: 40, 55: 20}
+Every singleton difference needs at least 9 terms.
+Sharp raw four-by-four marked join bound: 490
