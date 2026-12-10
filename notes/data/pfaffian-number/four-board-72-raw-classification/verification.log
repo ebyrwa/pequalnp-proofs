@@ -1,0 +1,8 @@
+Marked degree profile (6, 6, 6, 6, 8, 8, 8, 8, 8, 8) search nodes and complete embeddings at both anchors [(23, 2), (12, 1)]
+Marked degree profile (6, 6, 7, 7, 7, 7, 8, 8, 8, 8) search nodes and complete embeddings at both anchors [(1, 0), (1, 0)]
+Marked degree profile (6, 7, 7, 7, 7, 7, 7, 8, 8, 8) search nodes and complete embeddings at both anchors [(27, 4), (15, 2)]
+Marked degree profile (7, 7, 7, 7, 7, 7, 7, 7, 7, 9) search nodes and complete embeddings at both anchors [(27, 4), (15, 2)]
+Marked degree profile (7, 7, 7, 7, 7, 7, 7, 7, 8, 8) search nodes and complete embeddings at both anchors [(43, 4), (23, 2)]
+Three full-rank embeddings give the all-even signed orbit; twelve give 70 one-atom groups.
+The rank-four case has the 9,7,...,7 puncture profile. The only other unrestricted profile with an invisible label repeats one singleton twice.
+Every raw four-board formula of length 72 is all-even, or an elementary two-term enlargement of a 70-term star.
