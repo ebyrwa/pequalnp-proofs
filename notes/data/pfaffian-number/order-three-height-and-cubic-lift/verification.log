@@ -1,0 +1,5 @@
+Minimal cuts with weight ratio at most two: 96
+At most 181 words: test modulus 3^12
+At most 182 words: test modulus 3^23
+At most 183 words: test modulus 3^35
+19 distinct words: all 36 residues are 3 modulo 9; ranks of M, [M,u], [M,C,u] are 18,19,19.
