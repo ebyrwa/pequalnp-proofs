@@ -1,0 +1,1 @@
+All 216 matching coefficients verified for W-E, W+E and E, with costs 37, 37 and 8.
