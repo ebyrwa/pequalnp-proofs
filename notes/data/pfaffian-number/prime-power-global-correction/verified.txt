@@ -1,0 +1,12 @@
+Carry entries by valuation: [(1, 178), (2, 303), (3, 647), (4, 196), (5, 50), (6, 13)]
+All six starting formulas passed their matching-coordinate checks.
+Integer and fractional checks passed.
+For t>=2, n>=685(t-1)-40 implies strict separation from real formulas.
+Modulus 3 strict separation from board count 6
+Modulus 9 strict separation from board count 531
+Modulus 27 strict separation from board count 1186
+Modulus 81 strict separation from board count 1852
+Modulus 243 strict separation from board count 2522
+Modulus 729 strict separation from board count 3196
+Modulus 2187 strict separation from board count 3872
+Modulus 6561 strict separation from board count 4550
