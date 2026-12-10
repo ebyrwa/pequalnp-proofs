@@ -1,0 +1,4 @@
+Among 8,008 six-edge graphs exactly the 16 two-star supports survive.
+On each support 64 coefficient assignments give the target at every matching pair.
+matching-coordinate one-board orbit sizes [20] two-board orbit sizes [400, 2400, 3600]
+graph one-board orbit sizes [2, 18] two-board orbit sizes [4, 24, 36, 72, 72, 144, 216, 216, 324, 324, 432, 648, 1296, 1296, 1296]
